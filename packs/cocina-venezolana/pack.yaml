@@ -1,0 +1,729 @@
+id: cocina-venezolana
+version: 1
+updated: 2026-12-02
+language: es
+name: "Cocina del mundo: Venezuela"
+series: Cocina del mundo
+family: cocina-venezolana
+description: >-
+  La cocina de Venezuela, de los Andes a la isla de Margarita: pabellón criollo, arepa reina
+  pepiada, perico, caraotas negras, hallacas, pan de jamón, tequeños, cachapas, empanadas, asado
+  negro, pisca andina, hervido de gallina, mondongo, pastel de chucho, ensalada de gallina,
+  bollitos pelones, mandocas, golfeados, quesillo, bienmesabe, dulce de lechosa, papelón con limón
+  y chicha. Con equivalencias para los ingredientes menos habituales fuera de Venezuela.
+author: Miga
+authorGithub: calamares00
+cover:
+  emoji: "🌽"
+  kicker: Cocina del mundo
+  title: Venezuela
+  colors: ["#b91c1c", "#1e3a8a"]
+defaults:
+  origin: Venezuela
+  originCountry: VE
+  source: "Pack «Cocina del mundo: Venezuela» de Miga"
+recipes:
+
+  - name: Pabellón criollo
+    health: [YELLOW, "Plato completo con carne, caraotas y arroz: mucha proteína y fibra, pero abundante y con las tajadas fritas."]
+    nutrition: [820, 45, 95, 26]
+    photo: cocina-venezolana/pabellon-criollo.jpg
+    category: Carnes
+    difficulty: MEDIUM
+    prep: 30
+    cook: 150
+    servings: 6
+    notes: "El plato nacional: carne mechada, caraotas negras, arroz blanco y tajadas de plátano maduro. Las caraotas son las de la receta de este mismo pack; se pueden hacer la víspera. Con un huevo frito encima se llama «a caballo»."
+    tags: [plato único, tradicional]
+    ingredients:
+      - name: Carne mechada
+        items:
+          - [falda o aguja de ternera, 1, kg]
+          - [cebolla, 1, null]
+          - [pimiento rojo, 1, null]
+          - [ají dulce o pimiento verde italiano, 2, null]
+          - [dientes de ajo, 4, null]
+          - [tomates, 2, null]
+          - [comino molido, 1, cucharadita]
+          - [salsa inglesa, 1, cucharada]
+          - [aceite de girasol, 2, cucharada]
+          - [sal y pimienta negra, null, null]
+      - name: Para acompañar
+        items:
+          - [caraotas negras, 900, g]
+          - [arroz blanco, 400, g]
+          - [plátanos muy maduros, 3, null]
+          - [aceite para freír, null, null]
+    steps:
+      - Cuece la carne en agua con sal que la cubra, a fuego suave, unas 2 horas, hasta que se deshaga (40 minutos en olla exprés). Déjala templar en el caldo y desmenúzala en hebras con dos tenedores. Guarda un vaso del caldo.
+      - Pica la cebolla, los pimientos, los ajíes y el ajo, y ralla los tomates. Sofríe todo en el aceite a fuego medio 10 minutos.
+      - Añade la carne, el comino, la salsa inglesa y medio vaso del caldo. Cuece 15 minutos removiendo, hasta que esté jugosa pero sin caldo. Ajusta de sal y pimienta.
+      - Cuece el arroz blanco y calienta las caraotas.
+      - Pela los plátanos, córtalos en tajadas largas y fríelas hasta que estén doradas y caramelizadas.
+      - Sirve en cada plato arroz, caraotas, carne mechada y tajadas.
+
+  - name: Caraotas negras
+    health: [GREEN, "Legumbre con mucha fibra y proteína vegetal, con un sofrito de verduras y poca grasa."]
+    nutrition: [290, 17, 48, 4]
+    photo: cocina-venezolana/caraotas-negras.jpg
+    category: Legumbres
+    difficulty: EASY
+    prep: 15
+    cook: 120
+    servings: 6
+    notes: "Las caraotas son las alubias negras. Se remojan la víspera. En muchas casas se les pone una cucharadita de papelón o azúcar al final: son las «caraotas dulces»."
+    tags: [cuchara, vegana, sin gluten]
+    ingredients:
+      - items:
+          - [alubias negras secas, 500, g]
+          - [cebolla, 1, null]
+          - [pimiento rojo, 0.5, null]
+          - [ají dulce o pimiento verde italiano, 2, null]
+          - [dientes de ajo, 3, null]
+          - [comino molido, 1, cucharadita]
+          - [aceite de oliva, 2, cucharada]
+          - [sal, null, null]
+    steps:
+      - Remoja las alubias en agua fría la noche anterior.
+      - Escúrrelas, cúbrelas con agua limpia y cuécelas a fuego suave 1 hora y media, hasta que estén tiernas (25 minutos en olla exprés). Añade agua caliente si hace falta.
+      - Pica la cebolla, los pimientos, los ajíes y el ajo, y sofríelos en el aceite 10 minutos con el comino.
+      - Echa el sofrito a las caraotas, sala y cuece 20 minutos más, hasta que el caldo espese. Aplasta unas cuantas con la cuchara para que quede más cremoso.
+
+  - name: Arepa reina pepiada
+    health: [YELLOW, "Arepa de maíz con pollo y aguacate: buena proteína y grasa de calidad, pero con mayonesa."]
+    nutrition: [520, 26, 48, 24]
+    photo: cocina-venezolana/arepa-reina-pepiada.jpg
+    category: Panes y masas
+    difficulty: EASY
+    prep: 25
+    cook: 20
+    servings: 4
+    notes: "La arepa se hace con harina de maíz blanco precocida (la más conocida es la de marca P.A.N.), no con harina de maíz normal ni con maicena. La reina pepiada se rellena en frío."
+    tags: [desayuno, cena, sin gluten]
+    ingredients:
+      - name: Arepas
+        items:
+          - [harina de maíz blanco precocida, 300, g]
+          - [agua templada, 400, ml]
+          - [sal, 1, cucharadita]
+      - name: Relleno
+        items:
+          - [pechugas de pollo, 2, null]
+          - [aguacates maduros, 2, null]
+          - [mayonesa, 3, cucharada]
+          - [cebolla, 0.25, null]
+          - [cilantro fresco, 1, puñado]
+          - [limón, 0.5, null]
+          - [sal y pimienta negra, null, null]
+    steps:
+      - Cuece las pechugas en agua con sal 15 minutos. Déjalas templar y desmenúzalas.
+      - Machaca los aguacates con el zumo de limón y mézclalos con la mayonesa, la cebolla y el cilantro muy picados, el pollo, sal y pimienta.
+      - Para las arepas, disuelve la sal en el agua y añade la harina poco a poco, amasando hasta tener una masa suave que no se pegue. Déjala reposar 5 minutos.
+      - Forma 4 bolas, aplánalas en discos de 1,5 cm de grosor y ásalas en una plancha engrasada a fuego medio, 6-8 minutos por cada lado. Están listas cuando suenan huecas al darles golpecitos.
+      - Abre las arepas calientes por un lado como un bolsillo y rellénalas generosamente.
+
+  - name: Perico venezolano
+    health: [GREEN, "Huevos revueltos con tomate y cebolla: proteína y verdura con poca grasa."]
+    nutrition: [210, 13, 6, 15]
+    photo: cocina-venezolana/perico-venezolano.jpg
+    category: Huevos
+    difficulty: EASY
+    prep: 10
+    cook: 10
+    servings: 4
+    notes: El desayuno de cada día en Venezuela, dentro de una arepa o al lado.
+    tags: [desayuno, rápido, sin gluten, vegetariana]
+    ingredients:
+      - items:
+          - [huevos, 8, null]
+          - [tomates maduros, 2, null]
+          - [cebolla, 1, null]
+          - [ají dulce o pimiento verde italiano, 1, null]
+          - [mantequilla o aceite, 1, cucharada]
+          - [sal, null, null]
+    steps:
+      - Pica fina la cebolla, el ají y los tomates sin semillas.
+      - Sofríe la cebolla y el ají en la mantequilla a fuego medio 5 minutos. Añade el tomate y cuece 3 minutos.
+      - Echa los huevos batidos con sal y remueve a fuego suave hasta que cuajen cremosos.
+
+  - name: Hallacas
+    health: [RED, "Plato de fiesta muy elaborado con masa de maíz, tres carnes y grasa: muy calórico."]
+    nutrition: [640, 28, 58, 32]
+    photo: cocina-venezolana/hallacas.jpg
+    category: Carnes
+    difficulty: HARD
+    prep: 180
+    cook: 90
+    servings: 12
+    notes: "El plato de la Navidad venezolana, que se prepara en familia. Las hojas de plátano se encuentran congeladas en tiendas latinas o asiáticas. El guiso se puede hacer la víspera."
+    tags: [navidad, fiesta, sin gluten]
+    ingredients:
+      - name: Guiso
+        items:
+          - [carne de cerdo, 500, g]
+          - [carne de ternera, 500, g]
+          - [muslos de gallina o pollo, 500, g]
+          - [cebollas, 2, null]
+          - [pimientos rojos, 2, null]
+          - [ají dulce o pimiento verde italiano, 4, null]
+          - [puerros, 2, null]
+          - [dientes de ajo, 6, null]
+          - [tomates, 3, null]
+          - [vino dulce, 100, ml]
+          - [papelón o azúcar moreno, 2, cucharada]
+          - [alcaparras, 2, cucharada]
+          - [comino molido, 1, cucharadita]
+          - [aceite de oliva, 4, cucharada]
+          - [sal y pimienta negra, null, null]
+      - name: Masa
+        items:
+          - [harina de maíz blanco precocida, 1, kg]
+          - [caldo de la cocción de las carnes, 1.2, l]
+          - [aceite onotado (aceite con achiote), 150, ml]
+          - [sal, null, null]
+      - name: Adornos y envoltura
+        items:
+          - [aceitunas verdes, 24, null]
+          - [pasas, 100, g]
+          - [pimiento rojo asado, 1, null]
+          - [cebolla en aros, 1, null]
+          - [huevos duros, 2, null]
+          - [hojas de plátano, 1, kg]
+          - [cordel de cocina, null, null]
+    steps:
+      - Cuece las tres carnes en agua con sal 40 minutos. Guarda el caldo y corta las carnes en dados pequeños.
+      - Pica las verduras y sofríelas en el aceite 15 minutos. Añade las carnes, el vino, el papelón, las alcaparras, el comino, sal y pimienta y un poco de caldo, y cuece 30 minutos hasta que espese. Déjalo enfriar.
+      - Amasa la harina con el caldo templado, el aceite onotado y sal hasta tener una masa suave y anaranjada.
+      - Limpia las hojas de plátano con un paño húmedo y pásalas rápido por el fuego para que se ablanden. Córtalas en rectángulos de unos 30 x 25 cm.
+      - Unta las hojas con aceite onotado y extiende una bola de masa en una capa fina. Pon encima 2 cucharadas de guiso y los adornos (aceitunas, pasas, tiras de pimiento, aros de cebolla y huevo).
+      - Dobla la hoja juntando los bordes de la masa para cerrar el relleno, envuelve en otra hoja y átala con cordel en cruz.
+      - Cuece las hallacas en agua hirviendo con sal 1 hora. Escúrrelas y sírvelas calientes; se conservan una semana en la nevera y se congelan bien.
+
+  - name: Pan de jamón
+    health: [RED, "Pan dulce de Navidad relleno de jamón, aceitunas y pasas: mucha grasa y sal."]
+    nutrition: [420, 16, 50, 17]
+    photo: cocina-venezolana/pan-de-jamon.jpg
+    category: Panes y masas
+    difficulty: MEDIUM
+    prep: 30
+    cook: 35
+    servings: 10
+    notes: "Inventado en Caracas a principios del siglo XX, no falta en la mesa de Navidad junto a las hallacas."
+    tags: [navidad, al horno]
+    utensils: [Horno]
+    ingredients:
+      - name: Masa
+        items:
+          - [harina de fuerza, 500, g]
+          - [leche templada, 200, ml]
+          - [huevos, 2, null]
+          - [mantequilla, 80, g]
+          - [azúcar, 60, g]
+          - [levadura seca de panadería, 7, g]
+          - [sal, 1, cucharadita]
+      - name: Relleno
+        items:
+          - [jamón cocido en lonchas, 400, g]
+          - [beicon en lonchas, 150, g]
+          - [aceitunas verdes deshuesadas, 100, g]
+          - [pasas, 80, g]
+          - [huevo batido para pintar, 1, null]
+          - [papelón o azúcar moreno, 2, cucharada]
+    steps:
+      - Mezcla la harina, el azúcar, la levadura y la sal. Añade la leche, los huevos y la mantequilla blanda y amasa 10 minutos, hasta tener una masa lisa. Déjala tapada 1 hora, hasta que doble su volumen.
+      - Estira la masa en un rectángulo de 40 x 30 cm. Cúbrela con el jamón y el beicon, dejando libres los bordes, y reparte las aceitunas y las pasas.
+      - Enrolla por el lado largo, sella los extremos y pon el rollo en una bandeja con la unión hacia abajo. Pínchalo con un tenedor y déjalo levar 30 minutos.
+      - Pinta con el huevo batido mezclado con el papelón y hornea a 180 °C unos 35 minutos, hasta que esté bien dorado. Deja templar antes de cortar.
+
+  - name: Tequeños
+    health: [RED, "Palitos de queso envueltos en masa y fritos: mucha grasa."]
+    nutrition: [360, 14, 30, 20]
+    photo: cocina-venezolana/tequenos.jpg
+    category: Aperitivos y tapas
+    difficulty: MEDIUM
+    prep: 40
+    cook: 15
+    servings: 6
+    notes: "El aperitivo de todas las fiestas. El queso tradicional es el queso blanco duro llanero; fuera de Venezuela funciona un queso semicurado que no se derrita demasiado o un halloumi."
+    tags: [fiesta, frito, vegetariana]
+    ingredients:
+      - items:
+          - [harina de trigo, 300, g]
+          - [mantequilla fría, 60, g]
+          - [huevo, 1, null]
+          - [agua fría, 80, ml]
+          - [azúcar, 1, cucharadita]
+          - [sal, 0.5, cucharadita]
+          - [queso blanco duro o halloumi, 400, g]
+          - [aceite para freír, null, null]
+    steps:
+      - Mezcla la harina con la sal y el azúcar y desmenuza la mantequilla con los dedos. Añade el huevo y el agua y amasa hasta tener una masa lisa y firme. Déjala reposar 20 minutos.
+      - Corta el queso en bastones de 1 x 1 x 7 cm.
+      - Estira la masa muy fina y córtala en tiras de 1,5 cm de ancho.
+      - Envuelve cada bastón en espiral con una tira de masa, montando un poco cada vuelta y cubriendo bien las puntas.
+      - Fríelos en aceite a 180 °C hasta que estén dorados, 3-4 minutos. Escúrrelos sobre papel y sírvelos calientes.
+
+  - name: Cachapas con queso de mano
+    health: [YELLOW, "Tortita de maíz tierno con queso: hidratos y proteína, con bastante grasa del queso."]
+    nutrition: [480, 18, 52, 22]
+    photo: cocina-venezolana/cachapas-con-queso-de-mano.jpg
+    category: Desayunos y meriendas
+    difficulty: EASY
+    prep: 15
+    cook: 20
+    servings: 4
+    notes: "El queso de mano es un queso fresco y elástico que se vende en láminas; una buena mozzarella fresca es lo más parecido."
+    tags: [desayuno, vegetariana, sin gluten]
+    utensils: [Batidora]
+    ingredients:
+      - items:
+          - [granos de maíz dulce, 500, g]
+          - [leche, 80, ml]
+          - [harina de maíz blanco precocida, 50, g]
+          - [azúcar, 1, cucharada]
+          - [sal, 0.5, cucharadita]
+          - [mantequilla, 30, g]
+          - [queso de mano o mozzarella fresca, 400, g]
+    steps:
+      - Tritura el maíz con la leche, el azúcar y la sal hasta tener una masa espesa con algo de textura. Añade la harina de maíz y deja reposar 5 minutos.
+      - Calienta una sartén o plancha engrasada con un poco de mantequilla a fuego medio. Echa un cucharón de masa y extiéndela en un círculo de 15 cm.
+      - Cuando la superficie haga burbujas y los bordes estén secos, unos 3 minutos, dale la vuelta con cuidado y cuece 2 minutos más.
+      - Sirve cada cachapa caliente con una lámina de queso encima, doblada por la mitad, y un poco de mantequilla.
+
+  - name: Empanadas venezolanas
+    health: [RED, "Empanadas de maíz fritas: mucha grasa."]
+    nutrition: [450, 18, 46, 21]
+    photo: cocina-venezolana/empanadas-venezolanas.jpg
+    category: Aperitivos y tapas
+    difficulty: MEDIUM
+    prep: 30
+    cook: 20
+    servings: 6
+    notes: "Se hacen con harina de maíz precocida, no de trigo, y se rellenan de carne mechada, pollo, queso o caraotas con queso (las de «dominó»). Desayuno típico de playa."
+    tags: [desayuno, frito, sin gluten]
+    ingredients:
+      - name: Masa
+        items:
+          - [harina de maíz amarillo o blanco precocida, 400, g]
+          - [agua templada, 500, ml]
+          - [azúcar, 1, cucharada]
+          - [sal, 1, cucharadita]
+      - name: Relleno
+        items:
+          - [carne mechada o pollo desmenuzado, 400, g]
+          - [queso blanco rallado, 150, g]
+          - [aceite para freír, null, null]
+    steps:
+      - Disuelve la sal y el azúcar en el agua y añade la harina poco a poco hasta tener una masa suave. Déjala reposar 5 minutos.
+      - Haz bolas del tamaño de una nuez grande y aplástalas entre dos trozos de plástico (una bolsa abierta) en discos finos de 12 cm.
+      - Pon una cucharada de relleno en el centro, dobla con ayuda del plástico y sella los bordes presionando con el borde de un plato.
+      - Fríe en aceite caliente a 180 °C hasta que estén doradas y crujientes, unos 3 minutos por lado. Escúrrelas y sírvelas recién hechas.
+
+  - name: Asado negro
+    health: [YELLOW, "Carne magra guisada en una salsa con papelón: proteína, pero con azúcar."]
+    nutrition: [470, 48, 22, 20]
+    photo: cocina-venezolana/asado-negro.jpg
+    category: Carnes
+    difficulty: MEDIUM
+    prep: 20
+    cook: 150
+    servings: 6
+    notes: "Plato caraqueño de domingo. El color oscuro sale de caramelizar el papelón (panela) en el aceite antes de dorar la carne. Se acompaña de arroz blanco y tajadas."
+    tags: [domingo, tradicional, sin gluten]
+    ingredients:
+      - items:
+          - [redondo de ternera, 1.2, kg]
+          - [papelón o panela rallada, 100, g]
+          - [aceite de girasol, 3, cucharada]
+          - [cebollas, 2, null]
+          - [pimiento rojo, 1, null]
+          - [puerro, 1, null]
+          - [dientes de ajo, 4, null]
+          - [vino tinto, 200, ml]
+          - [salsa inglesa, 3, cucharada]
+          - [agua o caldo, 500, ml]
+          - [sal y pimienta negra, null, null]
+    steps:
+      - Salpimienta la carne y úntala con la salsa inglesa y el ajo machacado. Déjala macerar al menos 2 horas en la nevera (mejor toda la noche).
+      - Calienta el aceite en una olla y derrite el papelón a fuego medio hasta que esté muy oscuro, casi negro, sin que llegue a quemarse.
+      - Dora la carne en ese caramelo por todos los lados, con cuidado porque salpica.
+      - Añade las verduras picadas, el vino y el agua. Tapa y cuece a fuego suave unas 2 horas, dándole la vuelta de vez en cuando, hasta que esté tierna.
+      - Saca la carne, tritura la salsa y redúcela hasta que espese. Corta la carne en lonchas y sírvela bañada en la salsa.
+
+  - name: Pisca andina
+    health: [GREEN, "Caldo ligero de verduras con huevo y queso fresco: poca grasa y saciante."]
+    nutrition: [250, 13, 22, 12]
+    category: Sopas y cremas
+    difficulty: EASY
+    prep: 15
+    cook: 30
+    servings: 4
+    origin: Los Andes venezolanos
+    notes: "El desayuno de los páramos de Mérida y Táchira, para combatir el frío. Se acompaña de arepa andina."
+    tags: [desayuno, cuchara, sin gluten, vegetariana]
+    ingredients:
+      - items:
+          - [patatas, 3, null]
+          - [cebolla, 1, null]
+          - [cebolleta, 2, null]
+          - [dientes de ajo, 2, null]
+          - [cilantro fresco, 1, puñado]
+          - [leche, 250, ml]
+          - [agua, 1.2, l]
+          - [huevos, 4, null]
+          - [queso fresco, 150, g]
+          - [mantequilla, 1, cucharada]
+          - [sal, null, null]
+    steps:
+      - Sofríe en la mantequilla la cebolla, la cebolleta y el ajo picados 5 minutos.
+      - Añade las patatas en dados pequeños y el agua con sal, y cuece 15 minutos, hasta que estén tiernas.
+      - Agrega la leche y, con el caldo a fuego suave, casca los huevos uno a uno para que se escalfen, 3-4 minutos.
+      - Sirve con dados de queso fresco y mucho cilantro picado.
+
+  - name: Hervido de gallina
+    health: [GREEN, "Sopa de ave con muchas verduras y tubérculos: completa y con poca grasa si se desgrasa el caldo."]
+    nutrition: [430, 32, 48, 11]
+    category: Sopas y cremas
+    difficulty: EASY
+    prep: 30
+    cook: 120
+    servings: 8
+    notes: "La sopa de los domingos y de los días de frío. La yuca y el ocumo se encuentran en tiendas latinas; si no, usa más patata y boniato."
+    tags: [cuchara, domingo, sin gluten]
+    ingredients:
+      - items:
+          - [gallina o pollo de corral troceado, 1.5, kg]
+          - [mazorcas de maíz, 2, null]
+          - [yuca, 400, g]
+          - [ocumo o malanga, 300, g]
+          - [ñame o boniato, 300, g]
+          - [patatas, 2, null]
+          - [zanahorias, 2, null]
+          - [calabaza, 300, g]
+          - [cebolla, 1, null]
+          - [puerro, 1, null]
+          - [cilantro fresco, 1, manojo]
+          - [dientes de ajo, 3, null]
+          - [sal, null, null]
+    steps:
+      - Cuece la gallina en 4 litros de agua con la cebolla, el puerro y el ajo, a fuego suave, 1 hora y media (pollo de corral, 50 minutos). Retira la espuma al principio.
+      - Añade la yuca, el ocumo y el ñame pelados y troceados, y las mazorcas en rodajas. Cuece 20 minutos.
+      - Incorpora las patatas, las zanahorias y la calabaza troceadas y cuece 15 minutos más, hasta que todo esté tierno.
+      - Ajusta de sal y sirve con cilantro picado, la gallina en trozos y arepa o limón aparte.
+
+  - name: Mondongo venezolano
+    health: [YELLOW, "Guiso de callos con verduras y garbanzos: proteína y fibra, con algo de grasa."]
+    nutrition: [440, 30, 38, 18]
+    category: Guisos y potajes
+    difficulty: MEDIUM
+    prep: 40
+    cook: 180
+    servings: 8
+    notes: "Sopa espesa de callos de ternera, muy de fin de semana. Los callos ya limpios y precocidos acortan mucho la cocción."
+    tags: [cuchara, fin de semana]
+    ingredients:
+      - items:
+          - [callos de ternera limpios, 1, kg]
+          - [pata de cerdo, 1, null]
+          - [garbanzos cocidos, 400, g]
+          - [patatas, 3, null]
+          - [zanahorias, 2, null]
+          - [mazorca de maíz, 1, null]
+          - [calabaza, 300, g]
+          - [cebolla, 1, null]
+          - [pimiento rojo, 1, null]
+          - [ají dulce o pimiento verde italiano, 2, null]
+          - [dientes de ajo, 4, null]
+          - [tomates, 2, null]
+          - [comino molido, 1, cucharadita]
+          - [limones, 2, null]
+          - [cilantro fresco, 1, puñado]
+          - [sal, null, null]
+    steps:
+      - Lava los callos y la pata frotándolos con limón y sal. Cuécelos en agua abundante con sal 2 horas, hasta que estén tiernos (45 minutos en olla exprés). Córtalos en tiras y guarda el caldo.
+      - Sofríe la cebolla, los pimientos, los ajíes, el ajo y el tomate picados 10 minutos con el comino.
+      - Pon en la olla los callos, el caldo necesario, el sofrito, las patatas, las zanahorias, la calabaza en dados y el maíz en rodajas. Cuece 30 minutos.
+      - Añade los garbanzos y cuece 10 minutos más. Sirve con cilantro y un chorrito de limón.
+
+  - name: Pastel de chucho
+    health: [YELLOW, "Pastel de raya con plátano frito y queso: proteína de pescado, pero con fritura y queso."]
+    nutrition: [560, 32, 52, 25]
+    category: Pescados y mariscos
+    difficulty: HARD
+    prep: 45
+    cook: 60
+    servings: 6
+    origin: Isla de Margarita
+    notes: "La gran receta de Margarita: capas de plátano maduro frito, guiso de chucho (raya) y queso, como una lasaña. Fuera de la isla se hace con raya o con cazón."
+    tags: [al horno, tradicional]
+    utensils: [Horno]
+    ingredients:
+      - items:
+          - [raya o cazón, 800, g]
+          - [plátanos muy maduros, 5, null]
+          - [cebolla, 1, null]
+          - [pimiento rojo, 1, null]
+          - [ají dulce o pimiento verde italiano, 3, null]
+          - [dientes de ajo, 3, null]
+          - [tomates, 2, null]
+          - [comino molido, 0.5, cucharadita]
+          - [queso blanco rallado, 200, g]
+          - [huevos, 2, null]
+          - [aceite para freír, null, null]
+          - [aceite de oliva, 2, cucharada]
+          - [sal y pimienta negra, null, null]
+    steps:
+      - Cuece el pescado en agua con sal 10 minutos. Escúrrelo, quítale piel y espinas y desmenúzalo.
+      - Sofríe en el aceite de oliva la cebolla, los pimientos, los ajíes y el ajo picados 10 minutos. Añade el tomate rallado, el comino y el pescado, y cuece 10 minutos hasta que quede jugoso pero seco. Salpimienta.
+      - Pela los plátanos, córtalos en láminas largas y fríelas hasta que estén doradas. Escúrrelas.
+      - En una fuente engrasada, alterna capas de plátano, pescado y queso, terminando con plátano. Vierte por encima los huevos batidos y el resto del queso.
+      - Hornea a 180 °C 25 minutos, hasta que esté dorado. Deja reposar 10 minutos antes de cortar.
+
+  - name: Ensalada de gallina
+    health: [YELLOW, "Ensalada de patata, pollo y verduras con mayonesa: completa, pero calórica."]
+    nutrition: [430, 22, 28, 26]
+    category: Ensaladas
+    difficulty: EASY
+    prep: 30
+    cook: 30
+    servings: 8
+    notes: "Ensalada fría de fiesta y de Navidad, parecida a la ensaladilla rusa pero con gallina o pollo y manzana. Mejor de un día para otro."
+    tags: [navidad, fría, sin gluten]
+    ingredients:
+      - items:
+          - [pechugas de pollo o gallina, 2, null]
+          - [patatas, 4, null]
+          - [zanahorias, 2, null]
+          - [guisantes cocidos, 150, g]
+          - [manzana verde, 1, null]
+          - [cebolla, 0.5, null]
+          - [mayonesa, 200, g]
+          - [mostaza, 1, cucharadita]
+          - [sal y pimienta negra, null, null]
+    steps:
+      - Cuece las pechugas en agua con sal 15 minutos y desmenúzalas.
+      - Cuece las patatas y las zanahorias peladas en dados pequeños hasta que estén tiernas pero enteras, unos 10 minutos. Escúrrelas y déjalas enfriar.
+      - Mezcla las verduras, los guisantes, el pollo, la manzana en dados pequeños y la cebolla muy picada.
+      - Añade la mayonesa con la mostaza, sal y pimienta, y mezcla con suavidad. Enfría al menos 2 horas antes de servir.
+
+  - name: Bollitos pelones
+    health: [YELLOW, "Bolitas de masa de maíz rellenas de carne en salsa de tomate: proteína e hidratos, con fritura."]
+    nutrition: [420, 20, 46, 17]
+    category: Aperitivos y tapas
+    difficulty: MEDIUM
+    prep: 40
+    cook: 30
+    servings: 6
+    notes: Bolas de masa de arepa rellenas de carne guisada, fritas o cocidas y terminadas en salsa de tomate. Un plato de las casas caraqueñas.
+    tags: [casero, sin gluten]
+    ingredients:
+      - name: Masa y relleno
+        items:
+          - [harina de maíz blanco precocida, 300, g]
+          - [agua templada, 380, ml]
+          - [sal, 1, cucharadita]
+          - [carne picada de ternera, 300, g]
+          - [cebolla, 0.5, null]
+          - [ají dulce o pimiento verde italiano, 1, null]
+          - [aceite para freír, null, null]
+      - name: Salsa
+        items:
+          - [tomate triturado, 600, g]
+          - [cebolla, 0.5, null]
+          - [diente de ajo, 1, null]
+          - [comino molido, 0.5, cucharadita]
+          - [aceite de oliva, 2, cucharada]
+          - [sal, null, null]
+    steps:
+      - Sofríe la cebolla y el ají picados, añade la carne, sala y cuece hasta que esté seca. Deja enfriar.
+      - Prepara la masa con la harina, el agua y la sal. Forma bolas del tamaño de una nuez grande, hazles un hueco con el dedo, rellénalas de carne y ciérralas bien.
+      - Fríe las bolas en aceite caliente hasta que estén doradas, unos 4 minutos. Escúrrelas.
+      - Para la salsa, sofríe la cebolla y el ajo picados, añade el tomate, el comino y sal, y cuece 15 minutos. Pon los bollitos en la salsa y cuécelos juntos 5 minutos.
+
+  - name: Mandocas
+    health: [RED, "Rosquillas de maíz y plátano fritas con papelón: mucho azúcar y grasa."]
+    nutrition: [380, 7, 52, 16]
+    photo: cocina-venezolana/mandocas.jpg
+    category: Desayunos y meriendas
+    difficulty: MEDIUM
+    prep: 20
+    cook: 20
+    servings: 6
+    origin: Zulia
+    notes: Rosquillas fritas de masa de maíz con plátano maduro y papelón, típicas de Maracaibo. Se desayunan con queso blanco rallado o con mantequilla.
+    tags: [desayuno, frito, sin gluten]
+    ingredients:
+      - items:
+          - [harina de maíz blanco precocida, 300, g]
+          - [plátano muy maduro, 1, null]
+          - [papelón o panela rallada, 100, g]
+          - [agua caliente, 300, ml]
+          - [queso blanco rallado, 60, g]
+          - [anís en grano, 1, cucharadita]
+          - [sal, 0.5, cucharadita]
+          - [aceite para freír, null, null]
+    steps:
+      - Disuelve el papelón en el agua caliente y déjala templar.
+      - Machaca el plátano y mézclalo con la harina, el queso, el anís y la sal. Añade el agua con papelón poco a poco y amasa hasta tener una masa suave.
+      - Forma cilindros del grosor de un dedo y unos 15 cm de largo y une las puntas en forma de lágrima o rosca.
+      - Fríelas en aceite a 170 °C hasta que estén bien doradas, 3-4 minutos. Escúrrelas y sírvelas calientes.
+
+  - name: Golfeados
+    health: [RED, "Bollos dulces con papelón, anís y queso: mucho azúcar."]
+    nutrition: [410, 9, 62, 14]
+    photo: cocina-venezolana/golfeados.jpg
+    category: Repostería
+    difficulty: MEDIUM
+    prep: 40
+    cook: 30
+    servings: 12
+    notes: "Rollos dulces de papelón y anís, pegajosos y brillantes, que se comen con una lámina de queso blanco o queso de mano. Típicos de las panaderías venezolanas."
+    tags: [merienda, al horno]
+    utensils: [Horno]
+    ingredients:
+      - name: Masa
+        items:
+          - [harina de fuerza, 500, g]
+          - [leche templada, 220, ml]
+          - [huevo, 1, null]
+          - [mantequilla, 60, g]
+          - [azúcar, 50, g]
+          - [levadura seca de panadería, 7, g]
+          - [sal, 0.5, cucharadita]
+      - name: Relleno y almíbar
+        items:
+          - [papelón o panela rallada, 300, g]
+          - [queso blanco rallado, 150, g]
+          - [anís en grano, 1, cucharada]
+          - [mantequilla derretida, 40, g]
+          - [agua, 150, ml]
+          - [clavos, 3, null]
+    steps:
+      - Amasa los ingredientes de la masa 10 minutos, hasta que esté lisa, y déjala levar tapada 1 hora.
+      - Estira la masa en un rectángulo de 50 x 30 cm, píntala con la mantequilla y reparte 200 g de papelón, el queso y el anís.
+      - Enróllala por el lado largo y córtala en 12 rodajas. Colócalas en un molde engrasado, algo separadas, y déjalas levar 30 minutos.
+      - Hornea a 180 °C 25 minutos. Mientras, hierve el resto del papelón con el agua y los clavos 5 minutos para hacer un almíbar.
+      - Baña los golfeados con el almíbar al sacarlos del horno y hornéalos 5 minutos más para que brillen.
+
+  - name: Quesillo
+    health: [RED, "Flan de leche condensada con caramelo: mucho azúcar."]
+    nutrition: [360, 10, 52, 12]
+    photo: cocina-venezolana/quesillo.jpg
+    category: Postres
+    difficulty: EASY
+    prep: 15
+    cook: 60
+    servings: 8
+    notes: "El postre más venezolano, primo del flan. Lleva leche condensada y queda con pequeños agujeros, como un queso, de ahí su nombre."
+    tags: [postre, al baño maría, vegetariana, sin gluten]
+    utensils: [Horno, Batidora]
+    ingredients:
+      - items:
+          - [leche condensada, 400, g]
+          - [leche entera, 400, ml]
+          - [huevos, 5, null]
+          - [vainilla, 1, cucharadita]
+          - [azúcar para el caramelo, 150, g]
+    steps:
+      - Haz un caramelo con el azúcar en un cazo, sin remover, hasta que esté dorado. Viértelo en una quesillera o molde de flan y gíralo para cubrir el fondo y las paredes.
+      - Bate con la batidora la leche condensada, la leche, los huevos y la vainilla, solo hasta mezclar.
+      - Vierte la mezcla en el molde, tápalo y cuécelo al baño maría en el horno a 180 °C 50-60 minutos, hasta que esté cuajado (o 45 minutos en el fuego en una quesillera).
+      - Déjalo enfriar y luego al menos 4 horas en la nevera. Desmóldalo pasando un cuchillo por el borde.
+
+  - name: Bienmesabe venezolano
+    health: [RED, "Postre de coco con almíbar, yemas y bizcocho: muy dulce y calórico."]
+    nutrition: [430, 6, 55, 21]
+    category: Postres
+    difficulty: MEDIUM
+    prep: 30
+    cook: 30
+    servings: 8
+    notes: "Distinto del bienmesabe español: en Venezuela es un dulce de crema de coco con yemas en capas con bizcocho, adornado con canela. Se hace la víspera."
+    tags: [postre, fiesta, vegetariana]
+    ingredients:
+      - items:
+          - [leche de coco, 800, ml]
+          - [azúcar, 200, g]
+          - [yemas de huevo, 6, null]
+          - [bizcochos de soletilla, 24, null]
+          - [vino dulce o ron, 4, cucharada]
+          - [coco rallado, 40, g]
+          - [canela molida, 1, cucharadita]
+    steps:
+      - Calienta la leche de coco con el azúcar hasta que se disuelva.
+      - Bate las yemas, añade poco a poco un cazo de la leche caliente sin dejar de batir y vuélvelo al cazo. Cuece a fuego suave removiendo hasta que espese como unas natillas, sin que hierva.
+      - Moja los bizcochos en el vino dulce y cubre el fondo de una fuente. Cubre con la crema y repite las capas, terminando con crema.
+      - Espolvorea con coco rallado tostado y canela, y enfría al menos 6 horas.
+
+  - name: Dulce de lechosa
+    health: [RED, "Papaya verde en almíbar: casi todo azúcar."]
+    nutrition: [180, 1, 46, 0]
+    photo: cocina-venezolana/dulce-de-lechosa.jpg
+    category: Conservas y mermeladas
+    difficulty: EASY
+    prep: 20
+    cook: 60
+    servings: 10
+    notes: "Lechosa es como se llama la papaya en Venezuela. Este dulce de papaya verde en tiras no falta en la mesa de Navidad."
+    tags: [navidad, vegana, sin gluten]
+    ingredients:
+      - items:
+          - [papaya verde, 1.5, kg]
+          - [papelón o azúcar moreno, 500, g]
+          - [agua, 1, l]
+          - [canela en rama, 2, null]
+          - [clavos, 6, null]
+          - [bicarbonato, 1, cucharadita]
+    steps:
+      - Pela la papaya, quítale las semillas y córtala en tiras finas. Déjalas en remojo 1 hora en agua con el bicarbonato, para que queden firmes, y enjuágalas bien.
+      - Hierve el agua con el papelón, la canela y los clavos 10 minutos.
+      - Añade la papaya y cuece a fuego suave unos 45 minutos, hasta que esté brillante y el almíbar espeso.
+      - Guárdalo en tarros limpios. Se conserva varias semanas en la nevera.
+
+  - name: Papelón con limón
+    health: [YELLOW, "Bebida de panela con limón: refrescante, pero con bastante azúcar."]
+    nutrition: [120, 0, 31, 0]
+    photo: cocina-venezolana/papelon-con-limon.jpg
+    category: Bebidas
+    difficulty: EASY
+    prep: 10
+    cook: 5
+    servings: 6
+    notes: La bebida refrescante de las areperas, hecha con papelón (panela) disuelto en agua con mucho limón.
+    tags: [bebida, fría, vegana, sin gluten]
+    ingredients:
+      - items:
+          - [papelón o panela, 200, g]
+          - [agua, 1.5, l]
+          - [limones, 4, null]
+          - [hielo, null, null]
+    steps:
+      - Calienta medio litro de agua con el papelón troceado hasta que se disuelva.
+      - Añade el resto del agua fría y el zumo de los limones. Prueba y ajusta el dulzor.
+      - Sírvelo muy frío con hielo.
+
+  - name: Chicha venezolana
+    health: [YELLOW, "Bebida cremosa de arroz y leche: hidratos con azúcar añadido."]
+    nutrition: [260, 7, 46, 5]
+    photo: cocina-venezolana/chicha-venezolana.jpg
+    category: Bebidas
+    difficulty: EASY
+    prep: 10
+    cook: 30
+    servings: 6
+    notes: "Muy distinta de las chichas andinas: una bebida espesa de arroz cocido con leche, sin alcohol, que se vende en los puestos callejeros con canela y leche condensada por encima."
+    tags: [bebida, fría, vegetariana, sin gluten]
+    utensils: [Batidora]
+    ingredients:
+      - items:
+          - [arroz, 200, g]
+          - [agua, 1, l]
+          - [leche, 500, ml]
+          - [leche condensada, 150, g]
+          - [vainilla, 1, cucharadita]
+          - [canela molida, null, null]
+          - [hielo, null, null]
+    steps:
+      - Cuece el arroz en el agua a fuego suave 25 minutos, hasta que esté muy blando. Déjalo enfriar.
+      - Tritúralo con su agua, la leche, la leche condensada y la vainilla hasta que esté muy fino.
+      - Enfríalo en la nevera y sírvelo con hielo, canela molida y un hilo de leche condensada.

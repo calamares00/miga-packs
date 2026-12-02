@@ -101,6 +101,8 @@ Cada pack está en español y en inglés; la app muestra los del idioma en que l
 | 🧆 [World cuisine: Turkey](packs/turkish-cooking/pack.yaml) | World cuisine | en | 25 | [turkish-cooking-v2.zip](dist/turkish-cooking-v2.zip) |
 | 🥬 [Cocina del mundo: Corea](packs/cocina-coreana/pack.yaml) | Cocina del mundo | es | 25 | [cocina-coreana-v2.zip](dist/cocina-coreana-v2.zip) |
 | 🥬 [World cuisine: Korea](packs/korean-cooking/pack.yaml) | World cuisine | en | 25 | [korean-cooking-v2.zip](dist/korean-cooking-v2.zip) |
+| 🌽 [Cocina del mundo: Venezuela](packs/cocina-venezolana/pack.yaml) | Cocina del mundo | es | 23 | [cocina-venezolana-v1.zip](dist/cocina-venezolana-v1.zip) |
+| 🌽 [World cuisine: Venezuela](packs/venezuelan-cooking/pack.yaml) | World cuisine | en | 23 | [venezuelan-cooking-v1.zip](dist/venezuelan-cooking-v1.zip) |
 | 🫖 [Cocina fusión: anglo-india](packs/fusion-anglo-india/pack.yaml) | Cocina fusión | es | 8 | [fusion-anglo-india-v1.zip](dist/fusion-anglo-india-v1.zip) |
 | 🫖 [Fusion cuisine: Anglo-Indian](packs/anglo-indian-fusion/pack.yaml) | Fusion cuisine | en | 8 | [anglo-indian-fusion-v1.zip](dist/anglo-indian-fusion-v1.zip) |
 | 🥢 [Cocina fusión: chifa](packs/fusion-chifa/pack.yaml) | Cocina fusión | es | 8 | [fusion-chifa-v1.zip](dist/fusion-chifa-v1.zip) |
@@ -139,6 +141,8 @@ Cada pack está en español y en inglés; la app muestra los del idioma en que l
 | 🥚 [Healthy cooking: vegetarian](packs/healthy-vegetarian/pack.yaml) | Healthy cooking | en | 10 | [healthy-vegetarian-v1.zip](dist/healthy-vegetarian-v1.zip) |
 | 🌱 [Cocina saludable: vegano](packs/saludable-vegano/pack.yaml) | Cocina saludable | es | 10 | [saludable-vegano-v1.zip](dist/saludable-vegano-v1.zip) |
 | 🌱 [Healthy cooking: vegan](packs/healthy-vegan/pack.yaml) | Healthy cooking | en | 10 | [healthy-vegan-v1.zip](dist/healthy-vegan-v1.zip) |
+| 🏃 [Cocina saludable: semana precompetición](packs/saludable-semana-precompeticion/pack.yaml) | Cocina saludable | es | 10 | [saludable-semana-precompeticion-v1.zip](dist/saludable-semana-precompeticion-v1.zip) |
+| 🏃 [Healthy cooking: pre-competition week](packs/healthy-pre-competition-week/pack.yaml) | Healthy cooking | en | 10 | [healthy-pre-competition-week-v1.zip](dist/healthy-pre-competition-week-v1.zip) |
 
 Las recetas se redactaron con ayuda de un asistente de IA. Si ves algún error,
 abre un issue o un pull request.

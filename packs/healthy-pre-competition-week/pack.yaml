@@ -1,0 +1,257 @@
+id: healthy-pre-competition-week
+version: 1
+updated: 2026-12-02
+language: en
+name: "Healthy cooking: pre-competition week"
+series: Healthy cooking
+family: saludable-semana-precompeticion
+description: >-
+  Meals for the days before an endurance event (marathon, cycling, triathlon): plenty of easily
+  digested carbohydrate, moderate protein and little fat and fibre, so you start with full glycogen
+  stores and a settled stomach. Cream of rice with banana, toast with honey, macaroni with chicken,
+  chicken risotto, hake with potatoes, chicken with mash, stuffed jacket potato, banana and oat
+  smoothie, puffed rice bars and a turkey sandwich. For events longer than 90 minutes the usual
+  guidance is about 10-12 g of carbohydrate per kilo of body weight a day for the 36-48 hours
+  before; adjust it with a sports dietitian and don't try anything new on race day.
+author: Miga
+authorGithub: calamares00
+cover:
+  emoji: "🏃"
+  kicker: Healthy cooking
+  title: Pre-competition week
+  colors: ["#c2410c", "#facc15"]
+defaults:
+  source: "Miga «Healthy cooking: pre-competition week» pack"
+recipes:
+
+  - name: Cream of rice with banana and cinnamon
+    health: [GREEN, "Easily digested carbohydrate with little fat: a breakfast that sits lightly before training or racing."]
+    nutrition: [430, 13, 82, 6]
+    category: Breakfast and brunch
+    difficulty: EASY
+    prep: 5
+    cook: 10
+    servings: 2
+    notes: "Gentler on the stomach than oat porridge, which has more fibre. Have it 3-4 hours before the start."
+    tags: [breakfast, gluten-free, vegetarian]
+    ingredients:
+      - items:
+          - [rice flour or cream of rice, 80, g]
+          - [semi-skimmed milk, 500, ml]
+          - [ripe bananas, 2, null]
+          - [honey, 2, tbsp]
+          - [ground cinnamon, 0.5, tsp]
+          - [salt, 1, pinch]
+    steps:
+      - Mix the rice flour with a little cold milk.
+      - Heat the rest of the milk with the salt, stir in the rice flour mixture and cook over low heat for 5 minutes, stirring, until thick.
+      - Serve with the sliced banana, honey and cinnamon.
+
+  - name: White toast with honey and banana
+    health: [YELLOW, "White bread, honey and fruit: fast carbohydrate with little fibre, useful on race day but not as an everyday breakfast."]
+    nutrition: [420, 10, 84, 5]
+    category: Breakfast and brunch
+    difficulty: EASY
+    prep: 5
+    cook: 3
+    servings: 1
+    notes: "The classic race breakfast. White bread digests faster than wholemeal; keep wholemeal for the rest of the week."
+    tags: [breakfast, quick, vegetarian]
+    ingredients:
+      - items:
+          - [slices of white bread, 3, null]
+          - [honey, 2, tbsp]
+          - [ripe banana, 1, null]
+          - [peanut butter, 1, tsp]
+    steps:
+      - Toast the bread.
+      - Spread one slice thinly with peanut butter and all of them with honey.
+      - Top with the sliced banana.
+
+  - name: Macaroni with chicken and tomato
+    health: [GREEN, "Pasta with chicken and tomato: plenty of carbohydrate and lean protein, with little fat."]
+    nutrition: [610, 38, 92, 9]
+    photo: saludable-semana-precompeticion/macarrones-con-pollo-y-tomate.jpg
+    category: Pasta
+    difficulty: EASY
+    prep: 10
+    cook: 25
+    servings: 4
+    notes: "Dinner two days before. No chilli and not much onion or garlic, which upset some people before racing."
+    tags: [dinner, quick]
+    ingredients:
+      - items:
+          - [macaroni, 400, g]
+          - [chicken breasts, 2, null]
+          - [crushed tomatoes, 600, g]
+          - [onion, 0.5, null]
+          - [olive oil, 1, tbsp]
+          - [dried oregano, 1, tsp]
+          - [grated Parmesan, 30, g]
+          - [salt, null, null]
+    steps:
+      - Chop the onion very finely and soften it in the oil for 5 minutes. Add the tomato, oregano and salt, and cook for 15 minutes.
+      - Dice the chicken, season it and brown it in a non-stick pan with hardly any oil. Add it to the sauce.
+      - Cook the pasta, drain and mix it with the sauce. Serve with a little Parmesan.
+
+  - name: Chicken risotto
+    health: [GREEN, "Rice with chicken and stock: easily digested carbohydrate and protein, with little fibre and moderate fat."]
+    nutrition: [560, 32, 80, 11]
+    photo: saludable-semana-precompeticion/risotto-de-pollo.jpg
+    category: Rice
+    difficulty: MEDIUM
+    prep: 10
+    cook: 30
+    servings: 4
+    notes: A gentle rice dish, ideal for the 48 hours before.
+    tags: [dinner, gluten-free]
+    ingredients:
+      - items:
+          - [arborio or bomba rice, 320, g]
+          - [chicken breasts, 2, null]
+          - [chicken stock, 1.2, l]
+          - [onion, 0.5, null]
+          - [white wine, 80, ml]
+          - [grated Parmesan, 40, g]
+          - [olive oil, 1, tbsp]
+          - [salt, null, null]
+    steps:
+      - Heat the stock. Cut the chicken into small dice, season and brown it in the oil. Set it aside.
+      - In the same pan, soften the finely chopped onion for 5 minutes. Add the rice and toast it for 1 minute. Pour in the wine and let it evaporate.
+      - Add the hot stock a ladle at a time, stirring often, for about 18 minutes.
+      - Stir in the chicken in the last few minutes. Off the heat, add the Parmesan and leave for 2 minutes.
+
+  - name: Steamed hake with potatoes
+    health: [GREEN, "White fish with boiled potato: lean protein and carbohydrate, very light and easy to digest."]
+    nutrition: [400, 32, 52, 7]
+    category: Fish and seafood
+    difficulty: EASY
+    prep: 10
+    cook: 25
+    servings: 4
+    notes: A light meal for the day before that leaves you feeling good the next morning.
+    tags: [lunch, gluten-free]
+    ingredients:
+      - items:
+          - [hake fillets, 4, null]
+          - [potatoes, 1, kg]
+          - [extra virgin olive oil, 2, tbsp]
+          - [lemon, 1, null]
+          - [fresh parsley, 1, handful]
+          - [salt, null, null]
+    steps:
+      - Peel the potatoes, cut them into thick slices and boil them in salted water for 15-20 minutes, until tender.
+      - Steam the hake (in a steamer, or covered on top of the potatoes) for 6-8 minutes.
+      - Serve with a drizzle of oil, chopped parsley and a few drops of lemon.
+
+  - name: Grilled chicken with mashed potato
+    health: [GREEN, "Lean protein with a light potato mash: a complete meal that doesn't weigh you down."]
+    nutrition: [470, 40, 48, 12]
+    category: Meat
+    difficulty: EASY
+    prep: 10
+    cook: 25
+    servings: 4
+    tags: [lunch, gluten-free]
+    ingredients:
+      - items:
+          - [chicken breasts, 4, null]
+          - [potatoes, 1, kg]
+          - [semi-skimmed milk, 150, ml]
+          - [butter, 15, g]
+          - [olive oil, 1, tbsp]
+          - [salt, null, null]
+    steps:
+      - Boil the peeled and chopped potatoes in salted water for about 20 minutes.
+      - Drain and mash them with a potato ricer or fork with the hot milk and butter. Season.
+      - Slice the breasts into thin escalopes, season and cook them on a griddle with very little oil, 3 minutes per side.
+
+  - name: Jacket potato with tuna and cottage cheese
+    health: [GREEN, "Potato with tuna and cottage cheese: carbohydrate, protein and little fat."]
+    nutrition: [430, 30, 60, 7]
+    photo: saludable-semana-precompeticion/patata-asada-rellena-de-atun-y-requeson.jpg
+    category: Vegetables
+    difficulty: EASY
+    prep: 10
+    cook: 60
+    servings: 4
+    notes: In the microwave it is ready in 10-12 minutes (prick it first and turn it halfway).
+    tags: [lunch, baked, gluten-free]
+    utensils: [Oven]
+    ingredients:
+      - items:
+          - [large potatoes, 4, null]
+          - [tins of tuna in water, 2, null]
+          - [cottage cheese, 200, g]
+          - [chives, 1, handful]
+          - [salt and black pepper, null, null]
+    steps:
+      - Wash the potatoes, prick them with a fork and bake at 200 °C for about 50-60 minutes, until tender.
+      - Mix the drained tuna with the cottage cheese, chopped chives, salt and pepper.
+      - Split the potatoes lengthways, fluff the flesh a little with a fork and fill them with the mixture.
+
+  - name: Banana, oat and honey smoothie
+    health: [GREEN, "A smoothie with milk, fruit and oats: carbohydrate and some protein, easy to drink."]
+    nutrition: [400, 15, 70, 6]
+    category: Smoothies and juices
+    difficulty: EASY
+    prep: 5
+    cook: 0
+    servings: 2
+    notes: "A useful snack on loading days, when eating that much is hard: liquid carbohydrate is less filling."
+    tags: [snack, vegetarian]
+    utensils: [Blender]
+    ingredients:
+      - items:
+          - [ripe bananas, 2, null]
+          - [fine rolled oats, 40, g]
+          - [semi-skimmed milk, 400, ml]
+          - [honey, 2, tbsp]
+          - [ice, null, null]
+    steps:
+      - Blend everything until very smooth.
+      - Serve cold.
+
+  - name: Puffed rice and honey bars
+    health: [YELLOW, "Puffed rice with honey: fast carbohydrate for training or racing, but high in sugar."]
+    nutrition: [150, 2, 29, 3]
+    category: Baking
+    difficulty: EASY
+    prep: 15
+    cook: 5
+    servings: 12
+    notes: "To carry during the race or eat an hour before. They keep for a week in an airtight container."
+    tags: [snack, gluten-free, vegetarian]
+    ingredients:
+      - items:
+          - [puffed rice, 100, g]
+          - [honey, 120, g]
+          - [peanut butter, 40, g]
+          - [dried cranberries, 50, g]
+          - [salt, 1, pinch]
+    steps:
+      - Warm the honey with the peanut butter and salt over low heat until it bubbles for 1 minute.
+      - Mix it with the puffed rice and cranberries.
+      - Press the mixture into a tin lined with baking paper and chill for 1 hour. Cut into 12 bars.
+
+  - name: Turkey and fresh cheese sandwich
+    health: [GREEN, "Bread with turkey and fresh cheese: carbohydrate and protein with little fat, easy to carry."]
+    nutrition: [430, 28, 62, 7]
+    photo: saludable-semana-precompeticion/bocadillo-de-pavo-y-queso-fresco.jpg
+    category: Breakfast and brunch
+    difficulty: EASY
+    prep: 5
+    cook: 0
+    servings: 1
+    notes: "A practical snack for bib pick-up or the trip to the race."
+    tags: [snack, quick]
+    ingredients:
+      - items:
+          - [baguette, 100, g]
+          - [sliced turkey breast, 60, g]
+          - [fresh cheese, 40, g]
+          - [tomato, 0.5, null]
+          - [salt, null, null]
+    steps:
+      - Split the bread and rub it with the tomato.
+      - Fill with the turkey and sliced fresh cheese, and add a pinch of salt.

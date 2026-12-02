@@ -557,6 +557,21 @@
       "language": "es"
     },
     {
+      "id": "cocina-venezolana",
+      "name": "Cocina del mundo: Venezuela",
+      "series": "Cocina del mundo",
+      "family": "cocina-venezolana",
+      "author": "Miga",
+      "authorGithub": "calamares00",
+      "description": "La cocina de Venezuela, de los Andes a la isla de Margarita: pabellón criollo, arepa reina pepiada, perico, caraotas negras, hallacas, pan de jamón, tequeños, cachapas, empanadas, asado negro, pisca andina, hervido de gallina, mondongo, pastel de chucho, ensalada de gallina, bollitos pelones, mandocas, golfeados, quesillo, bienmesabe, dulce de lechosa, papelón con limón y chicha. Con equivalencias para los ingredientes menos habituales fuera de Venezuela.",
+      "coverImageUrl": "packs/cocina-venezolana/cover.jpg",
+      "latestVersion": 1,
+      "recipeCount": 23,
+      "downloadUrl": "dist/cocina-venezolana-v1.zip",
+      "sha256": "2da21bf6aa1e534b13a7ea8409f132afc9772fe76246c7d04c609ad0309c20ea",
+      "language": "es"
+    },
+    {
       "id": "cocina-vietnamita",
       "name": "Cocina del mundo: Vietnam",
       "series": "Cocina del mundo",
@@ -1034,6 +1049,21 @@
       "recipeCount": 10,
       "downloadUrl": "dist/healthy-low-salt-v2.zip",
       "sha256": "357d670f069245762109686a1f7f5f731fd4a76bd086e955938096ffc77739c4",
+      "language": "en"
+    },
+    {
+      "id": "healthy-pre-competition-week",
+      "name": "Healthy cooking: pre-competition week",
+      "series": "Healthy cooking",
+      "family": "saludable-semana-precompeticion",
+      "author": "Miga",
+      "authorGithub": "calamares00",
+      "description": "Meals for the days before an endurance event (marathon, cycling, triathlon): plenty of easily digested carbohydrate, moderate protein and little fat and fibre, so you start with full glycogen stores and a settled stomach. Cream of rice with banana, toast with honey, macaroni with chicken, chicken risotto, hake with potatoes, chicken with mash, stuffed jacket potato, banana and oat smoothie, puffed rice bars and a turkey sandwich. For events longer than 90 minutes the usual guidance is about 10-12 g of carbohydrate per kilo of body weight a day for the 36-48 hours before; adjust it with a sports dietitian and don't try anything new on race day.",
+      "coverImageUrl": "packs/healthy-pre-competition-week/cover.jpg",
+      "latestVersion": 1,
+      "recipeCount": 10,
+      "downloadUrl": "dist/healthy-pre-competition-week-v1.zip",
+      "sha256": "c824e9cc57313dba78db0f236a9f26de9015aaa5abb716d9a6d1e7ba71c44ac4",
       "language": "en"
     },
     {
@@ -1562,6 +1592,21 @@
       "language": "es"
     },
     {
+      "id": "saludable-semana-precompeticion",
+      "name": "Cocina saludable: semana precompetición",
+      "series": "Cocina saludable",
+      "family": "saludable-semana-precompeticion",
+      "author": "Miga",
+      "authorGithub": "calamares00",
+      "description": "Comidas para los días antes de una prueba de resistencia (maratón, ciclismo, triatlón): muchos hidratos fáciles de digerir, proteína moderada y poca grasa y fibra, para llegar con los depósitos de glucógeno llenos y sin molestias de estómago. Crema de arroz con plátano, tostadas con miel, macarrones con pollo, risotto de pollo, merluza con patatas, pollo con puré, patata asada rellena, batido de plátano y avena, barritas de arroz inflado y bocadillo de pavo. Para pruebas de más de 90 minutos, la pauta habitual es tomar unos 10-12 g de hidratos por kilo de peso al día en las 36-48 horas previas; ajústala con un dietista-nutricionista deportivo y no estrenes nada el día de la carrera.",
+      "coverImageUrl": "packs/saludable-semana-precompeticion/cover.jpg",
+      "latestVersion": 1,
+      "recipeCount": 10,
+      "downloadUrl": "dist/saludable-semana-precompeticion-v1.zip",
+      "sha256": "42c2040a44140cb6ba3953b527ea225c61a7d4ab10e4e2eac81db58d86a34f50",
+      "language": "es"
+    },
+    {
       "id": "saludable-sin-gluten",
       "name": "Cocina saludable: sin gluten",
       "series": "Cocina saludable",
@@ -1934,6 +1979,21 @@
       "recipeCount": 25,
       "downloadUrl": "dist/turkish-cooking-v2.zip",
       "sha256": "1e6bc446e9635c48f3053a480bded4a83bc14da66dd4f35fe069d63f374054a8",
+      "language": "en"
+    },
+    {
+      "id": "venezuelan-cooking",
+      "name": "World cuisine: Venezuela",
+      "series": "World cuisine",
+      "family": "cocina-venezolana",
+      "author": "Miga",
+      "authorGithub": "calamares00",
+      "description": "Cooking from Venezuela, from the Andes to Margarita Island: pabellón criollo, reina pepiada arepa, perico, black beans, hallacas, pan de jamón, tequeños, cachapas, empanadas, asado negro, pisca andina, hen hervido, mondongo, pastel de chucho, chicken salad, bollitos pelones, mandocas, golfeados, quesillo, bienmesabe, green papaya sweet, papelón con limón and chicha. With substitutes for the ingredients that are harder to find outside Venezuela.",
+      "coverImageUrl": "packs/venezuelan-cooking/cover.jpg",
+      "latestVersion": 1,
+      "recipeCount": 23,
+      "downloadUrl": "dist/venezuelan-cooking-v1.zip",
+      "sha256": "f4d49097255cf2bc680846495a71837cbab5504fc930c4523b3b3a7fefb37fc1",
       "language": "en"
     },
     {

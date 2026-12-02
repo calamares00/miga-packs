@@ -1,0 +1,22 @@
+# Origin of every photo in this folder: source page, author and licence (CC0 1.0, Public domain,
+# CC BY x.y or CC BY-SA x.y). tools/build.py refuses a recipe photo without an entry here.
+
+risotto-de-pollo.jpg:
+  source: https://commons.wikimedia.org/wiki/File:-2020-01-16_Lemon_Chicken_Risotto_with_Parmesan,_Trimingham_(2).JPG
+  author: "Kolforn"
+  license: CC BY-SA 4.0
+
+patata-asada-rellena-de-atun-y-requeson.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Baked_potato_with_tuna,_sweetcorn_and_mayonnaise_-_Waitrose_caf%C3%A9,_Worthing_2025-12-11.jpg
+  author: "Andy Li"
+  license: CC0 1.0
+
+macarrones-con-pollo-y-tomate.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Baked_chicken_steak_pasta_with_tomato_sauce.jpg
+  author: "Apeach316"
+  license: CC BY-SA 2.0
+
+bocadillo-de-pavo-y-queso-fresco.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Turkey_sandwich_001.jpg
+  author: "stu_spivack"
+  license: CC BY-SA 2.0

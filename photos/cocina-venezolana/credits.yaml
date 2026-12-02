@@ -1,0 +1,82 @@
+# Origin of every photo in this folder: source page, author and licence (CC0 1.0, Public domain,
+# CC BY x.y or CC BY-SA x.y). tools/build.py refuses a recipe photo without an entry here.
+
+pabellon-criollo.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Criollo.jpg
+  author: "Seamar31"
+  license: Public domain
+
+caraotas-negras.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Guiso_de_frijoles_negros.jpg
+  author: "Juan Emilio Prades Bel"
+  license: CC BY-SA 4.0
+
+arepa-reina-pepiada.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Arepa-reina-pepiada-arepasdelgringo.jpg
+  author: "Mitdralla"
+  license: CC BY-SA 4.0
+
+perico-venezolano.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Arepa_perico.jpg
+  author: "Pequeño mar"
+  license: CC BY-SA 4.0
+
+hallacas.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Hallaca,_Venezuelan_Christmas_food.jpg
+  author: "Wilfredor"
+  license: CC BY-SA 4.0
+
+pan-de-jamon.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Pan_de_jamon,_Venezuelan_food.jpg
+  author: "Wilfredo Rodríguez"
+  license: CC BY-SA 4.0
+
+tequenos.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Teque%C3%B1os_fritos.jpg
+  author: "Muago"
+  license: CC0 1.0
+
+cachapas-con-queso-de-mano.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Cachapa_1.jpg
+  author: "Caldobasico"
+  license: CC BY-SA 4.0
+
+empanadas-venezolanas.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Empanada_venezolana.jpg
+  author: "Muago"
+  license: CC0 1.0
+
+asado-negro.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Asado_negro.jpg
+  author: "Mi acento culinario"
+  license: CC BY-SA 4.0
+
+mandocas.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Mandocaszulianas.JPG
+  author: "George Miquilena"
+  license: CC0 1.0
+
+golfeados.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Golfeado_4.jpg
+  author: "Muago"
+  license: CC0 1.0
+
+quesillo.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Quesillo_venezolano_2.jpg
+  author: "Muago"
+  license: CC0 1.0
+
+dulce-de-lechosa.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Dulce_de_lechosa.jpg
+  author: "Muago"
+  license: CC0 1.0
+
+papelon-con-limon.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Papel%C3%B3n_con_lim%C3%B3n_2.jpg
+  author: "Muago"
+  license: CC0 1.0
+
+chicha-venezolana.jpg:
+  source: https://commons.wikimedia.org/wiki/File:Chicha_venezolana.jpg
+  author: "Muago"
+  license: CC0 1.0

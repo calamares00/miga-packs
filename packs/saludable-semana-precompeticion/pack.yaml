@@ -1,0 +1,258 @@
+id: saludable-semana-precompeticion
+version: 1
+updated: 2026-12-02
+language: es
+name: "Cocina saludable: semana precompetición"
+series: Cocina saludable
+family: saludable-semana-precompeticion
+description: >-
+  Comidas para los días antes de una prueba de resistencia (maratón, ciclismo, triatlón): muchos
+  hidratos fáciles de digerir, proteína moderada y poca grasa y fibra, para llegar con los depósitos
+  de glucógeno llenos y sin molestias de estómago. Crema de arroz con plátano, tostadas con miel,
+  macarrones con pollo, risotto de pollo, merluza con patatas, pollo con puré, patata asada rellena,
+  batido de plátano y avena, barritas de arroz inflado y bocadillo de pavo. Para pruebas de más de
+  90 minutos, la pauta habitual es tomar unos 10-12 g de hidratos por kilo de peso al día en las
+  36-48 horas previas; ajústala con un dietista-nutricionista deportivo y no estrenes nada el día
+  de la carrera.
+author: Miga
+authorGithub: calamares00
+cover:
+  emoji: "🏃"
+  kicker: Cocina saludable
+  title: Semana precompetición
+  colors: ["#c2410c", "#facc15"]
+defaults:
+  source: "Pack «Cocina saludable: semana precompetición» de Miga"
+recipes:
+
+  - name: Crema de arroz con plátano y canela
+    health: [GREEN, "Hidratos de digestión fácil con poca grasa: un desayuno que no pesa antes de entrenar o competir."]
+    nutrition: [430, 13, 82, 6]
+    category: Desayunos y meriendas
+    difficulty: EASY
+    prep: 5
+    cook: 10
+    servings: 2
+    notes: "Más suave para el estómago que las gachas de avena, que tienen más fibra. Tómala 3-4 horas antes de la salida."
+    tags: [desayuno, sin gluten, vegetariana]
+    ingredients:
+      - items:
+          - [harina de arroz o crema de arroz, 80, g]
+          - [leche semidesnatada, 500, ml]
+          - [plátanos maduros, 2, null]
+          - [miel, 2, cucharada]
+          - [canela molida, 0.5, cucharadita]
+          - [sal, 1, pizca]
+    steps:
+      - Disuelve la harina de arroz en un poco de leche fría.
+      - Calienta el resto de la leche con la sal, añade la harina disuelta y cuece a fuego suave 5 minutos removiendo, hasta que espese.
+      - Sirve con el plátano en rodajas, la miel y la canela.
+
+  - name: Tostadas de pan blanco con miel y plátano
+    health: [YELLOW, "Pan blanco, miel y fruta: hidratos rápidos con poca fibra, útiles el día de la prueba pero no como desayuno de cada día."]
+    nutrition: [420, 10, 84, 5]
+    category: Desayunos y meriendas
+    difficulty: EASY
+    prep: 5
+    cook: 3
+    servings: 1
+    notes: "El clásico desayuno de carrera. El pan blanco se digiere antes que el integral; deja el integral para el resto de la semana."
+    tags: [desayuno, rápido, vegetariana]
+    ingredients:
+      - items:
+          - [rebanadas de pan blanco, 3, null]
+          - [miel, 2, cucharada]
+          - [plátano maduro, 1, null]
+          - [crema de cacahuete, 1, cucharadita]
+    steps:
+      - Tuesta el pan.
+      - Unta una de las tostadas con una capa fina de crema de cacahuete y todas con miel.
+      - Cubre con el plátano en rodajas.
+
+  - name: Macarrones con pollo y tomate
+    health: [GREEN, "Pasta con pollo y tomate: muchos hidratos y proteína magra, con poca grasa."]
+    nutrition: [610, 38, 92, 9]
+    photo: saludable-semana-precompeticion/macarrones-con-pollo-y-tomate.jpg
+    category: Pastas
+    difficulty: EASY
+    prep: 10
+    cook: 25
+    servings: 4
+    notes: "La cena de los dos días antes. Sin picante ni mucha cebolla ni ajo, que a algunos les sientan mal antes de competir."
+    tags: [cena, rápido]
+    ingredients:
+      - items:
+          - [macarrones, 400, g]
+          - [pechugas de pollo, 2, null]
+          - [tomate triturado, 600, g]
+          - [cebolla, 0.5, null]
+          - [aceite de oliva, 1, cucharada]
+          - [orégano seco, 1, cucharadita]
+          - [queso parmesano rallado, 30, g]
+          - [sal, null, null]
+    steps:
+      - Pica la cebolla muy fina y póchala en el aceite 5 minutos. Añade el tomate, el orégano y sal, y cuece 15 minutos.
+      - Corta el pollo en dados, sálalo y dóralo en una sartén antiadherente sin apenas aceite. Añádelo a la salsa.
+      - Cuece la pasta, escúrrela y mézclala con la salsa. Sirve con un poco de parmesano.
+
+  - name: Risotto de pollo
+    health: [GREEN, "Arroz con pollo y caldo: hidratos fáciles de digerir y proteína, con poca fibra y grasa moderada."]
+    nutrition: [560, 32, 80, 11]
+    photo: saludable-semana-precompeticion/risotto-de-pollo.jpg
+    category: Arroces
+    difficulty: MEDIUM
+    prep: 10
+    cook: 30
+    servings: 4
+    notes: Un plato de arroz suave, ideal para las 48 horas previas.
+    tags: [cena, sin gluten]
+    ingredients:
+      - items:
+          - [arroz arborio o bomba, 320, g]
+          - [pechugas de pollo, 2, null]
+          - [caldo de pollo, 1.2, l]
+          - [cebolla, 0.5, null]
+          - [vino blanco, 80, ml]
+          - [queso parmesano rallado, 40, g]
+          - [aceite de oliva, 1, cucharada]
+          - [sal, null, null]
+    steps:
+      - Calienta el caldo. Corta el pollo en dados pequeños, sálalo y dóralo en el aceite. Sácalo.
+      - En la misma cazuela, pocha la cebolla muy picada 5 minutos. Añade el arroz y nácaralo 1 minuto. Echa el vino y deja que se evapore.
+      - Ve añadiendo el caldo caliente cucharón a cucharón, removiendo a menudo, durante unos 18 minutos.
+      - Incorpora el pollo en los últimos minutos. Fuera del fuego, añade el parmesano y deja reposar 2 minutos.
+
+  - name: Merluza al vapor con patatas
+    health: [GREEN, "Pescado blanco con patata cocida: proteína magra e hidratos, muy ligero y fácil de digerir."]
+    nutrition: [400, 32, 52, 7]
+    category: Pescados y mariscos
+    difficulty: EASY
+    prep: 10
+    cook: 25
+    servings: 4
+    notes: Una comida ligera para la víspera, que deja buena sensación para el día siguiente.
+    tags: [comida, sin gluten]
+    ingredients:
+      - items:
+          - [lomos de merluza, 4, null]
+          - [patatas, 1, kg]
+          - [aceite de oliva virgen extra, 2, cucharada]
+          - [limón, 1, null]
+          - [perejil fresco, 1, puñado]
+          - [sal, null, null]
+    steps:
+      - Pela las patatas, córtalas en rodajas gruesas y cuécelas en agua con sal 15-20 minutos, hasta que estén tiernas.
+      - Cuece la merluza al vapor (en una vaporera o tapada sobre las patatas) 6-8 minutos.
+      - Sirve con un hilo de aceite, perejil picado y unas gotas de limón.
+
+  - name: Pollo a la plancha con puré de patata
+    health: [GREEN, "Proteína magra con un puré de patata ligero: comida completa que no pesa."]
+    nutrition: [470, 40, 48, 12]
+    category: Carnes
+    difficulty: EASY
+    prep: 10
+    cook: 25
+    servings: 4
+    tags: [comida, sin gluten]
+    ingredients:
+      - items:
+          - [pechugas de pollo, 4, null]
+          - [patatas, 1, kg]
+          - [leche semidesnatada, 150, ml]
+          - [mantequilla, 15, g]
+          - [aceite de oliva, 1, cucharada]
+          - [sal, null, null]
+    steps:
+      - Cuece las patatas peladas y troceadas en agua con sal unos 20 minutos.
+      - Escúrrelas y aplástalas con un pasapurés o un tenedor con la leche caliente y la mantequilla. Ajusta de sal.
+      - Abre las pechugas en filetes finos, sálalos y hazlos a la plancha con muy poco aceite, 3 minutos por lado.
+
+  - name: Patata asada rellena de atún y requesón
+    health: [GREEN, "Patata con atún y requesón: hidratos, proteína y poca grasa."]
+    nutrition: [430, 30, 60, 7]
+    photo: saludable-semana-precompeticion/patata-asada-rellena-de-atun-y-requeson.jpg
+    category: Verduras
+    difficulty: EASY
+    prep: 10
+    cook: 60
+    servings: 4
+    notes: En microondas está lista en 10-12 minutos (pínchala antes y dale la vuelta a mitad).
+    tags: [comida, al horno, sin gluten]
+    utensils: [Horno]
+    ingredients:
+      - items:
+          - [patatas grandes, 4, null]
+          - [latas de atún al natural, 2, null]
+          - [requesón, 200, g]
+          - [cebollino, 1, puñado]
+          - [sal y pimienta negra, null, null]
+    steps:
+      - Lava las patatas, pínchalas con un tenedor y ásalas a 200 °C unos 50-60 minutos, hasta que estén tiernas.
+      - Mezcla el atún escurrido con el requesón, el cebollino picado, sal y pimienta.
+      - Abre las patatas a lo largo, ahueca un poco la pulpa con un tenedor y rellénalas con la mezcla.
+
+  - name: Batido de plátano, avena y miel
+    health: [GREEN, "Batido con leche, fruta y avena: hidratos y algo de proteína, fácil de tomar."]
+    nutrition: [400, 15, 70, 6]
+    category: Batidos y zumos
+    difficulty: EASY
+    prep: 5
+    cook: 0
+    servings: 2
+    notes: "Útil como tentempié en los días de carga, cuando cuesta comer tanto: los hidratos líquidos llenan menos."
+    tags: [tentempié, vegetariana]
+    utensils: [Batidora]
+    ingredients:
+      - items:
+          - [plátanos maduros, 2, null]
+          - [copos de avena finos, 40, g]
+          - [leche semidesnatada, 400, ml]
+          - [miel, 2, cucharada]
+          - [hielo, null, null]
+    steps:
+      - Tritura todos los ingredientes hasta que quede muy fino.
+      - Sírvelo frío.
+
+  - name: Barritas de arroz inflado y miel
+    health: [YELLOW, "Arroz inflado con miel: hidratos rápidos para entrenar o competir, pero con mucho azúcar."]
+    nutrition: [150, 2, 29, 3]
+    category: Repostería
+    difficulty: EASY
+    prep: 15
+    cook: 5
+    servings: 12
+    notes: "Para llevar en la carrera o tomar una hora antes. Se conservan una semana en un recipiente cerrado."
+    tags: [tentempié, sin gluten, vegetariana]
+    ingredients:
+      - items:
+          - [arroz inflado, 100, g]
+          - [miel, 120, g]
+          - [crema de cacahuete, 40, g]
+          - [arándanos secos, 50, g]
+          - [sal, 1, pizca]
+    steps:
+      - Calienta la miel con la crema de cacahuete y la sal a fuego suave hasta que burbujee 1 minuto.
+      - Mézclala con el arroz inflado y los arándanos.
+      - Aprieta la mezcla en un molde forrado con papel de horno y déjala enfriar en la nevera 1 hora. Córtala en 12 barritas.
+
+  - name: Bocadillo de pavo y queso fresco
+    health: [GREEN, "Pan con pavo y queso fresco: hidratos y proteína con poca grasa, fácil de llevar."]
+    nutrition: [430, 28, 62, 7]
+    photo: saludable-semana-precompeticion/bocadillo-de-pavo-y-queso-fresco.jpg
+    category: Desayunos y meriendas
+    difficulty: EASY
+    prep: 5
+    cook: 0
+    servings: 1
+    notes: "Una merienda práctica para la recogida del dorsal o el viaje a la prueba."
+    tags: [merienda, rápido]
+    ingredients:
+      - items:
+          - [pan de barra, 100, g]
+          - [pechuga de pavo en lonchas, 60, g]
+          - [queso fresco, 40, g]
+          - [tomate, 0.5, null]
+          - [sal, null, null]
+    steps:
+      - Abre el pan y frótalo con el tomate.
+      - Rellena con el pavo y el queso fresco en lonchas, y añade una pizca de sal.

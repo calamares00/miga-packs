@@ -1,0 +1,729 @@
+id: venezuelan-cooking
+version: 1
+updated: 2026-12-02
+language: en
+name: "World cuisine: Venezuela"
+series: World cuisine
+family: cocina-venezolana
+description: >-
+  Cooking from Venezuela, from the Andes to Margarita Island: pabellón criollo, reina pepiada arepa,
+  perico, black beans, hallacas, pan de jamón, tequeños, cachapas, empanadas, asado negro, pisca
+  andina, hen hervido, mondongo, pastel de chucho, chicken salad, bollitos pelones, mandocas,
+  golfeados, quesillo, bienmesabe, green papaya sweet, papelón con limón and chicha. With
+  substitutes for the ingredients that are harder to find outside Venezuela.
+author: Miga
+authorGithub: calamares00
+cover:
+  emoji: "🌽"
+  kicker: World cuisine
+  title: Venezuela
+  colors: ["#b91c1c", "#1e3a8a"]
+defaults:
+  origin: Venezuela
+  originCountry: VE
+  source: "Miga «World cuisine: Venezuela» pack"
+recipes:
+
+  - name: Pabellón criollo
+    health: [YELLOW, "A complete plate of beef, black beans and rice: plenty of protein and fibre, but large and with fried plantain."]
+    nutrition: [820, 45, 95, 26]
+    photo: cocina-venezolana/pabellon-criollo.jpg
+    category: Meat
+    difficulty: MEDIUM
+    prep: 30
+    cook: 150
+    servings: 6
+    notes: "The national dish: shredded beef (carne mechada), black beans, white rice and fried ripe plantain. The beans are this pack's black beans recipe and can be made the day before. With a fried egg on top it is called «a caballo»."
+    tags: [one-plate meal, traditional]
+    ingredients:
+      - name: Shredded beef
+        items:
+          - [beef flank or chuck, 1, kg]
+          - [onion, 1, null]
+          - [red pepper, 1, null]
+          - [sweet ají peppers or green Italian peppers, 2, null]
+          - [garlic cloves, 4, null]
+          - [tomatoes, 2, null]
+          - [ground cumin, 1, tsp]
+          - [Worcestershire sauce, 1, tbsp]
+          - [sunflower oil, 2, tbsp]
+          - [salt and black pepper, null, null]
+      - name: To serve
+        items:
+          - [black beans, 900, g]
+          - [white rice, 400, g]
+          - [very ripe plantains, 3, null]
+          - [oil for frying, null, null]
+    steps:
+      - Simmer the beef in salted water to cover for about 2 hours, until it falls apart (40 minutes in a pressure cooker). Let it cool in the broth and shred it with two forks. Keep a glass of the broth.
+      - Chop the onion, peppers, ají peppers and garlic, and grate the tomatoes. Fry everything in the oil over medium heat for 10 minutes.
+      - Add the beef, cumin, Worcestershire sauce and half a glass of broth. Cook for 15 minutes, stirring, until juicy but without liquid. Season with salt and pepper.
+      - Cook the white rice and heat the beans.
+      - Peel the plantains, cut them into long slices and fry them until golden and caramelised.
+      - Serve each plate with rice, beans, shredded beef and fried plantain.
+
+  - name: Venezuelan black beans (caraotas negras)
+    health: [GREEN, "A legume dish high in fibre and plant protein, with a vegetable base and little fat."]
+    nutrition: [290, 17, 48, 4]
+    photo: cocina-venezolana/caraotas-negras.jpg
+    category: Legumes
+    difficulty: EASY
+    prep: 15
+    cook: 120
+    servings: 6
+    notes: "Caraotas are black beans. Soak them the night before. Many homes stir in a teaspoon of papelón or sugar at the end: «caraotas dulces»."
+    tags: [comfort food, vegan, gluten-free]
+    ingredients:
+      - items:
+          - [dried black beans, 500, g]
+          - [onion, 1, null]
+          - [red pepper, 0.5, null]
+          - [sweet ají peppers or green Italian peppers, 2, null]
+          - [garlic cloves, 3, null]
+          - [ground cumin, 1, tsp]
+          - [olive oil, 2, tbsp]
+          - [salt, null, null]
+    steps:
+      - Soak the beans in cold water overnight.
+      - Drain, cover with fresh water and simmer for 1½ hours, until tender (25 minutes in a pressure cooker). Add hot water if needed.
+      - Chop the onion, peppers, ají peppers and garlic and fry them in the oil for 10 minutes with the cumin.
+      - Add the mixture to the beans, season and cook for 20 minutes more, until the liquid thickens. Mash a few beans with the spoon to make it creamier.
+
+  - name: Reina pepiada arepa
+    health: [YELLOW, "A corn arepa with chicken and avocado: good protein and healthy fat, but with mayonnaise."]
+    nutrition: [520, 26, 48, 24]
+    photo: cocina-venezolana/arepa-reina-pepiada.jpg
+    category: Breads and doughs
+    difficulty: EASY
+    prep: 25
+    cook: 20
+    servings: 4
+    notes: "Arepas are made with precooked white maize flour (the best-known brand is P.A.N.), not ordinary cornmeal or cornflour. The reina pepiada filling is served cold."
+    tags: [breakfast, dinner, gluten-free]
+    ingredients:
+      - name: Arepas
+        items:
+          - [precooked white maize flour, 300, g]
+          - [warm water, 400, ml]
+          - [salt, 1, tsp]
+      - name: Filling
+        items:
+          - [chicken breasts, 2, null]
+          - [ripe avocados, 2, null]
+          - [mayonnaise, 3, tbsp]
+          - [onion, 0.25, null]
+          - [fresh coriander, 1, handful]
+          - [lime, 0.5, null]
+          - [salt and black pepper, null, null]
+    steps:
+      - Poach the chicken breasts in salted water for 15 minutes. Let them cool a little and shred them.
+      - Mash the avocados with the lime juice and mix with the mayonnaise, the finely chopped onion and coriander, the chicken, salt and pepper.
+      - For the arepas, dissolve the salt in the water and add the flour little by little, kneading into a smooth dough that does not stick. Rest it for 5 minutes.
+      - Shape 4 balls, flatten them into 1.5 cm thick discs and cook them on an oiled griddle over medium heat for 6-8 minutes per side. They are done when they sound hollow when tapped.
+      - Split the hot arepas open on one side like a pocket and fill them generously.
+
+  - name: Perico (Venezuelan scrambled eggs)
+    health: [GREEN, "Scrambled eggs with tomato and onion: protein and vegetables with little fat."]
+    nutrition: [210, 13, 6, 15]
+    photo: cocina-venezolana/perico-venezolano.jpg
+    category: Eggs
+    difficulty: EASY
+    prep: 10
+    cook: 10
+    servings: 4
+    notes: Venezuela's everyday breakfast, inside an arepa or next to it.
+    tags: [breakfast, quick, gluten-free, vegetarian]
+    ingredients:
+      - items:
+          - [eggs, 8, null]
+          - [ripe tomatoes, 2, null]
+          - [onion, 1, null]
+          - [sweet ají pepper or green Italian pepper, 1, null]
+          - [butter or oil, 1, tbsp]
+          - [salt, null, null]
+    steps:
+      - Finely chop the onion, the ají pepper and the deseeded tomatoes.
+      - Fry the onion and pepper in the butter over medium heat for 5 minutes. Add the tomato and cook for 3 minutes.
+      - Pour in the eggs beaten with salt and stir over low heat until they set creamy.
+
+  - name: Hallacas
+    health: [RED, "A labour-intensive festive dish of maize dough, three meats and fat: very high in calories."]
+    nutrition: [640, 28, 58, 32]
+    photo: cocina-venezolana/hallacas.jpg
+    category: Meat
+    difficulty: HARD
+    prep: 180
+    cook: 90
+    servings: 12
+    notes: "The dish of Venezuelan Christmas, made as a family. Banana leaves are sold frozen in Latin American or Asian shops. The filling can be made the day before."
+    tags: [christmas, celebration, gluten-free]
+    ingredients:
+      - name: Filling
+        items:
+          - [pork, 500, g]
+          - [beef, 500, g]
+          - [hen or chicken thighs, 500, g]
+          - [onions, 2, null]
+          - [red peppers, 2, null]
+          - [sweet ají peppers or green Italian peppers, 4, null]
+          - [leeks, 2, null]
+          - [garlic cloves, 6, null]
+          - [tomatoes, 3, null]
+          - [sweet wine, 100, ml]
+          - [papelón or dark brown sugar, 2, tbsp]
+          - [capers, 2, tbsp]
+          - [ground cumin, 1, tsp]
+          - [olive oil, 4, tbsp]
+          - [salt and black pepper, null, null]
+      - name: Dough
+        items:
+          - [precooked white maize flour, 1, kg]
+          - [broth from cooking the meats, 1.2, l]
+          - [annatto oil (onoto), 150, ml]
+          - [salt, null, null]
+      - name: Garnishes and wrapping
+        items:
+          - [green olives, 24, null]
+          - [raisins, 100, g]
+          - [roasted red pepper, 1, null]
+          - [onion rings, 1, null]
+          - [hard-boiled eggs, 2, null]
+          - [banana leaves, 1, kg]
+          - [kitchen string, null, null]
+    steps:
+      - Simmer the three meats in salted water for 40 minutes. Keep the broth and cut the meats into small dice.
+      - Chop the vegetables and fry them in the oil for 15 minutes. Add the meats, wine, papelón, capers, cumin, salt, pepper and a little broth, and cook for 30 minutes until thick. Let it cool.
+      - Knead the flour with the warm broth, annatto oil and salt into a soft orange dough.
+      - Wipe the banana leaves with a damp cloth and pass them quickly over a flame to soften them. Cut them into rectangles of about 30 x 25 cm.
+      - Brush the leaves with annatto oil and spread a ball of dough into a thin layer. Put 2 tablespoons of filling and the garnishes (olives, raisins, pepper strips, onion rings and egg) on top.
+      - Fold the leaf so the edges of the dough meet and enclose the filling, wrap in another leaf and tie it crosswise with string.
+      - Boil the hallacas in salted water for 1 hour. Drain and serve hot; they keep for a week in the fridge and freeze well.
+
+  - name: Pan de jamón (Venezuelan ham bread)
+    health: [RED, "A sweet Christmas bread filled with ham, olives and raisins: high in fat and salt."]
+    nutrition: [420, 16, 50, 17]
+    photo: cocina-venezolana/pan-de-jamon.jpg
+    category: Breads and doughs
+    difficulty: MEDIUM
+    prep: 30
+    cook: 35
+    servings: 10
+    notes: "Created in Caracas in the early 20th century, it is always on the Christmas table next to the hallacas."
+    tags: [christmas, baked]
+    utensils: [Oven]
+    ingredients:
+      - name: Dough
+        items:
+          - [strong bread flour, 500, g]
+          - [warm milk, 200, ml]
+          - [eggs, 2, null]
+          - [butter, 80, g]
+          - [sugar, 60, g]
+          - [dried yeast, 7, g]
+          - [salt, 1, tsp]
+      - name: Filling
+        items:
+          - [sliced cooked ham, 400, g]
+          - [sliced bacon, 150, g]
+          - [pitted green olives, 100, g]
+          - [raisins, 80, g]
+          - [beaten egg for brushing, 1, null]
+          - [papelón or dark brown sugar, 2, tbsp]
+    steps:
+      - Mix the flour, sugar, yeast and salt. Add the milk, eggs and soft butter and knead for 10 minutes into a smooth dough. Cover and leave for 1 hour, until doubled.
+      - Roll the dough into a 40 x 30 cm rectangle. Cover it with the ham and bacon, leaving the edges free, and scatter the olives and raisins.
+      - Roll it up from the long side, seal the ends and place it seam side down on a tray. Prick with a fork and leave to rise for 30 minutes.
+      - Brush with the beaten egg mixed with the papelón and bake at 180 °C for about 35 minutes, until deep golden. Let it cool a little before slicing.
+
+  - name: Tequeños
+    health: [RED, "Cheese sticks wrapped in dough and fried: high in fat."]
+    nutrition: [360, 14, 30, 20]
+    photo: cocina-venezolana/tequenos.jpg
+    category: Appetizers and tapas
+    difficulty: MEDIUM
+    prep: 40
+    cook: 15
+    servings: 6
+    notes: "The party snack. The traditional cheese is hard white queso llanero; outside Venezuela use a semi-cured cheese that doesn't melt too much, or halloumi."
+    tags: [party, fried, vegetarian]
+    ingredients:
+      - items:
+          - [plain flour, 300, g]
+          - [cold butter, 60, g]
+          - [egg, 1, null]
+          - [cold water, 80, ml]
+          - [sugar, 1, tsp]
+          - [salt, 0.5, tsp]
+          - [hard white cheese or halloumi, 400, g]
+          - [oil for frying, null, null]
+    steps:
+      - Mix the flour with the salt and sugar and rub in the butter with your fingers. Add the egg and water and knead into a smooth, firm dough. Rest it for 20 minutes.
+      - Cut the cheese into 1 x 1 x 7 cm sticks.
+      - Roll the dough out very thin and cut it into 1.5 cm wide strips.
+      - Wrap each stick in a spiral with a strip of dough, overlapping each turn a little and covering the ends well.
+      - Fry in oil at 180 °C until golden, 3-4 minutes. Drain on paper and serve hot.
+
+  - name: Cachapas with queso de mano
+    health: [YELLOW, "A fresh-corn pancake with cheese: carbohydrate and protein, with quite a lot of fat from the cheese."]
+    nutrition: [480, 18, 52, 22]
+    photo: cocina-venezolana/cachapas-con-queso-de-mano.jpg
+    category: Breakfast and brunch
+    difficulty: EASY
+    prep: 15
+    cook: 20
+    servings: 4
+    notes: "Queso de mano is a fresh, stretchy cheese sold in sheets; good fresh mozzarella is the closest."
+    tags: [breakfast, vegetarian, gluten-free]
+    utensils: [Blender]
+    ingredients:
+      - items:
+          - [sweetcorn kernels, 500, g]
+          - [milk, 80, ml]
+          - [precooked white maize flour, 50, g]
+          - [sugar, 1, tbsp]
+          - [salt, 0.5, tsp]
+          - [butter, 30, g]
+          - [queso de mano or fresh mozzarella, 400, g]
+    steps:
+      - Blend the corn with the milk, sugar and salt into a thick batter with some texture. Stir in the maize flour and rest for 5 minutes.
+      - Heat a frying pan or griddle greased with a little butter over medium heat. Pour in a ladle of batter and spread it into a 15 cm circle.
+      - When the surface bubbles and the edges are dry, about 3 minutes, turn it carefully and cook for 2 minutes more.
+      - Serve each cachapa hot with a slice of cheese on top, folded in half, and a little butter.
+
+  - name: Venezuelan empanadas
+    health: [RED, "Fried maize-dough empanadas: high in fat."]
+    nutrition: [450, 18, 46, 21]
+    photo: cocina-venezolana/empanadas-venezolanas.jpg
+    category: Appetizers and tapas
+    difficulty: MEDIUM
+    prep: 30
+    cook: 20
+    servings: 6
+    notes: "Made with precooked maize flour, not wheat, and filled with shredded beef, chicken, cheese or black beans with cheese (the «dominó»). A classic beach breakfast."
+    tags: [breakfast, fried, gluten-free]
+    ingredients:
+      - name: Dough
+        items:
+          - [precooked yellow or white maize flour, 400, g]
+          - [warm water, 500, ml]
+          - [sugar, 1, tbsp]
+          - [salt, 1, tsp]
+      - name: Filling
+        items:
+          - [shredded beef or chicken, 400, g]
+          - [grated white cheese, 150, g]
+          - [oil for frying, null, null]
+    steps:
+      - Dissolve the salt and sugar in the water and add the flour little by little into a soft dough. Rest it for 5 minutes.
+      - Make balls the size of a large walnut and flatten them between two pieces of plastic (a cut-open bag) into thin 12 cm discs.
+      - Put a spoonful of filling in the middle, fold over using the plastic and seal the edges by pressing with the rim of a plate.
+      - Fry in hot oil at 180 °C until golden and crisp, about 3 minutes per side. Drain and serve straight away.
+
+  - name: Asado negro
+    health: [YELLOW, "Lean beef braised in a papelón sauce: protein, but with sugar."]
+    nutrition: [470, 48, 22, 20]
+    photo: cocina-venezolana/asado-negro.jpg
+    category: Meat
+    difficulty: MEDIUM
+    prep: 20
+    cook: 150
+    servings: 6
+    notes: "A Caracas Sunday dish. The dark colour comes from caramelising the papelón (panela) in the oil before browning the beef. Served with white rice and fried plantain."
+    tags: [sunday, traditional, gluten-free]
+    ingredients:
+      - items:
+          - [beef eye of round, 1.2, kg]
+          - [grated papelón or panela, 100, g]
+          - [sunflower oil, 3, tbsp]
+          - [onions, 2, null]
+          - [red pepper, 1, null]
+          - [leek, 1, null]
+          - [garlic cloves, 4, null]
+          - [red wine, 200, ml]
+          - [Worcestershire sauce, 3, tbsp]
+          - [water or stock, 500, ml]
+          - [salt and black pepper, null, null]
+    steps:
+      - Season the beef and rub it with the Worcestershire sauce and crushed garlic. Leave it in the fridge for at least 2 hours (overnight is better).
+      - Heat the oil in a pot and melt the papelón over medium heat until very dark, almost black, without letting it burn.
+      - Brown the beef in that caramel on all sides, carefully because it spits.
+      - Add the chopped vegetables, wine and water. Cover and simmer for about 2 hours, turning now and then, until tender.
+      - Lift out the beef, blend the sauce and reduce it until thick. Slice the beef and serve it covered in the sauce.
+
+  - name: Pisca andina
+    health: [GREEN, "A light vegetable broth with egg and fresh cheese: low in fat and filling."]
+    nutrition: [250, 13, 22, 12]
+    category: Soups
+    difficulty: EASY
+    prep: 15
+    cook: 30
+    servings: 4
+    origin: Venezuelan Andes
+    notes: "The breakfast of the high moors of Mérida and Táchira, against the cold. Served with an Andean arepa."
+    tags: [breakfast, comfort food, gluten-free, vegetarian]
+    ingredients:
+      - items:
+          - [potatoes, 3, null]
+          - [onion, 1, null]
+          - [spring onions, 2, null]
+          - [garlic cloves, 2, null]
+          - [fresh coriander, 1, handful]
+          - [milk, 250, ml]
+          - [water, 1.2, l]
+          - [eggs, 4, null]
+          - [fresh cheese, 150, g]
+          - [butter, 1, tbsp]
+          - [salt, null, null]
+    steps:
+      - Fry the chopped onion, spring onion and garlic in the butter for 5 minutes.
+      - Add the potatoes in small dice and the salted water, and cook for 15 minutes, until tender.
+      - Add the milk and, with the broth barely simmering, crack in the eggs one by one so they poach, 3-4 minutes.
+      - Serve with cubes of fresh cheese and plenty of chopped coriander.
+
+  - name: Hen hervido (Venezuelan hen soup)
+    health: [GREEN, "A poultry soup with lots of vegetables and roots: complete and low in fat if the broth is skimmed."]
+    nutrition: [430, 32, 48, 11]
+    category: Soups
+    difficulty: EASY
+    prep: 30
+    cook: 120
+    servings: 8
+    notes: "The soup for Sundays and cold days. Cassava and ocumo (taro) are sold in Latin American shops; if you can't find them, use more potato and sweet potato."
+    tags: [comfort food, sunday, gluten-free]
+    ingredients:
+      - items:
+          - [hen or free-range chicken pieces, 1.5, kg]
+          - [corn cobs, 2, null]
+          - [cassava, 400, g]
+          - [ocumo or taro, 300, g]
+          - [yam or sweet potato, 300, g]
+          - [potatoes, 2, null]
+          - [carrots, 2, null]
+          - [pumpkin, 300, g]
+          - [onion, 1, null]
+          - [leek, 1, null]
+          - [fresh coriander, 1, bunch]
+          - [garlic cloves, 3, null]
+          - [salt, null, null]
+    steps:
+      - Simmer the hen in 4 litres of water with the onion, leek and garlic for 1½ hours (free-range chicken, 50 minutes). Skim off the foam at the start.
+      - Add the peeled and chopped cassava, taro and yam, and the corn cut into rounds. Cook for 20 minutes.
+      - Add the chopped potatoes, carrots and pumpkin and cook for 15 minutes more, until everything is tender.
+      - Season and serve with chopped coriander, the hen in pieces and arepa or lime on the side.
+
+  - name: Venezuelan mondongo
+    health: [YELLOW, "A tripe stew with vegetables and chickpeas: protein and fibre, with some fat."]
+    nutrition: [440, 30, 38, 18]
+    category: Stews
+    difficulty: MEDIUM
+    prep: 40
+    cook: 180
+    servings: 8
+    notes: "A thick beef tripe soup, very much a weekend dish. Cleaned, pre-cooked tripe shortens the cooking a lot."
+    tags: [comfort food, weekend]
+    ingredients:
+      - items:
+          - [cleaned beef tripe, 1, kg]
+          - [pig's trotter, 1, null]
+          - [cooked chickpeas, 400, g]
+          - [potatoes, 3, null]
+          - [carrots, 2, null]
+          - [corn cob, 1, null]
+          - [pumpkin, 300, g]
+          - [onion, 1, null]
+          - [red pepper, 1, null]
+          - [sweet ají peppers or green Italian peppers, 2, null]
+          - [garlic cloves, 4, null]
+          - [tomatoes, 2, null]
+          - [ground cumin, 1, tsp]
+          - [limes, 2, null]
+          - [fresh coriander, 1, handful]
+          - [salt, null, null]
+    steps:
+      - Wash the tripe and trotter, rubbing them with lime and salt. Simmer them in plenty of salted water for 2 hours, until tender (45 minutes in a pressure cooker). Cut into strips and keep the broth.
+      - Fry the chopped onion, peppers, ají peppers, garlic and tomato for 10 minutes with the cumin.
+      - Put the tripe, enough broth, the fried vegetables, the potatoes, carrots, diced pumpkin and corn in rounds in the pot. Cook for 30 minutes.
+      - Add the chickpeas and cook for 10 minutes more. Serve with coriander and a squeeze of lime.
+
+  - name: Pastel de chucho (ray and plantain bake)
+    health: [YELLOW, "A ray bake with fried plantain and cheese: fish protein, but with frying and cheese."]
+    nutrition: [560, 32, 52, 25]
+    category: Fish and seafood
+    difficulty: HARD
+    prep: 45
+    cook: 60
+    servings: 6
+    origin: Margarita Island
+    notes: "Margarita's great recipe: layers of fried ripe plantain, stewed chucho (ray) and cheese, like a lasagne. Away from the island it is made with ray or dogfish."
+    tags: [baked, traditional]
+    utensils: [Oven]
+    ingredients:
+      - items:
+          - [ray or dogfish, 800, g]
+          - [very ripe plantains, 5, null]
+          - [onion, 1, null]
+          - [red pepper, 1, null]
+          - [sweet ají peppers or green Italian peppers, 3, null]
+          - [garlic cloves, 3, null]
+          - [tomatoes, 2, null]
+          - [ground cumin, 0.5, tsp]
+          - [grated white cheese, 200, g]
+          - [eggs, 2, null]
+          - [oil for frying, null, null]
+          - [olive oil, 2, tbsp]
+          - [salt and black pepper, null, null]
+    steps:
+      - Poach the fish in salted water for 10 minutes. Drain, remove the skin and bones and flake it.
+      - Fry the chopped onion, peppers, ají peppers and garlic in the olive oil for 10 minutes. Add the grated tomato, cumin and fish and cook for 10 minutes until juicy but dry. Season.
+      - Peel the plantains, cut them into long slices and fry them until golden. Drain.
+      - In a greased dish, layer plantain, fish and cheese, finishing with plantain. Pour the beaten eggs and the rest of the cheese over the top.
+      - Bake at 180 °C for 25 minutes, until golden. Rest for 10 minutes before cutting.
+
+  - name: Venezuelan chicken salad (ensalada de gallina)
+    health: [YELLOW, "A potato, chicken and vegetable salad with mayonnaise: complete, but high in calories."]
+    nutrition: [430, 22, 28, 26]
+    category: Salads
+    difficulty: EASY
+    prep: 30
+    cook: 30
+    servings: 8
+    notes: "A cold salad for parties and Christmas, similar to Russian salad but with hen or chicken and apple. Better the next day."
+    tags: [christmas, cold, gluten-free]
+    ingredients:
+      - items:
+          - [chicken or hen breasts, 2, null]
+          - [potatoes, 4, null]
+          - [carrots, 2, null]
+          - [cooked peas, 150, g]
+          - [green apple, 1, null]
+          - [onion, 0.5, null]
+          - [mayonnaise, 200, g]
+          - [mustard, 1, tsp]
+          - [salt and black pepper, null, null]
+    steps:
+      - Poach the breasts in salted water for 15 minutes and shred them.
+      - Cook the peeled potatoes and carrots in small dice until tender but whole, about 10 minutes. Drain and let them cool.
+      - Mix the vegetables, peas, chicken, apple in small dice and very finely chopped onion.
+      - Add the mayonnaise with the mustard, salt and pepper, and fold gently. Chill for at least 2 hours before serving.
+
+  - name: Bollitos pelones
+    health: [YELLOW, "Maize-dough balls filled with beef in tomato sauce: protein and carbohydrate, with frying."]
+    nutrition: [420, 20, 46, 17]
+    category: Appetizers and tapas
+    difficulty: MEDIUM
+    prep: 40
+    cook: 30
+    servings: 6
+    notes: Balls of arepa dough filled with stewed beef, fried or boiled and finished in tomato sauce. A Caracas home dish.
+    tags: [homemade, gluten-free]
+    ingredients:
+      - name: Dough and filling
+        items:
+          - [precooked white maize flour, 300, g]
+          - [warm water, 380, ml]
+          - [salt, 1, tsp]
+          - [minced beef, 300, g]
+          - [onion, 0.5, null]
+          - [sweet ají pepper or green Italian pepper, 1, null]
+          - [oil for frying, null, null]
+      - name: Sauce
+        items:
+          - [crushed tomatoes, 600, g]
+          - [onion, 0.5, null]
+          - [garlic clove, 1, null]
+          - [ground cumin, 0.5, tsp]
+          - [olive oil, 2, tbsp]
+          - [salt, null, null]
+    steps:
+      - Fry the chopped onion and pepper, add the beef, season and cook until dry. Let it cool.
+      - Make the dough with the flour, water and salt. Shape balls the size of a large walnut, make a hole with your finger, fill them with beef and close them well.
+      - Fry the balls in hot oil until golden, about 4 minutes. Drain.
+      - For the sauce, fry the chopped onion and garlic, add the tomato, cumin and salt, and cook for 15 minutes. Put the bollitos in the sauce and cook together for 5 minutes.
+
+  - name: Mandocas
+    health: [RED, "Fried maize and plantain rings with papelón: a lot of sugar and fat."]
+    nutrition: [380, 7, 52, 16]
+    photo: cocina-venezolana/mandocas.jpg
+    category: Breakfast and brunch
+    difficulty: MEDIUM
+    prep: 20
+    cook: 20
+    servings: 6
+    origin: Zulia
+    notes: Fried rings of maize dough with ripe plantain and papelón, typical of Maracaibo. Eaten for breakfast with grated white cheese or butter.
+    tags: [breakfast, fried, gluten-free]
+    ingredients:
+      - items:
+          - [precooked white maize flour, 300, g]
+          - [very ripe plantain, 1, null]
+          - [grated papelón or panela, 100, g]
+          - [hot water, 300, ml]
+          - [grated white cheese, 60, g]
+          - [aniseed, 1, tsp]
+          - [salt, 0.5, tsp]
+          - [oil for frying, null, null]
+    steps:
+      - Dissolve the papelón in the hot water and let it cool to warm.
+      - Mash the plantain and mix it with the flour, cheese, aniseed and salt. Add the papelón water little by little and knead into a soft dough.
+      - Roll finger-thick ropes about 15 cm long and join the ends into a teardrop or ring.
+      - Fry them in oil at 170 °C until deep golden, 3-4 minutes. Drain and serve hot.
+
+  - name: Golfeados
+    health: [RED, "Sweet buns with papelón, aniseed and cheese: high in sugar."]
+    nutrition: [410, 9, 62, 14]
+    photo: cocina-venezolana/golfeados.jpg
+    category: Baking
+    difficulty: MEDIUM
+    prep: 40
+    cook: 30
+    servings: 12
+    notes: "Sticky, glossy papelón and aniseed rolls, eaten with a slice of white cheese or queso de mano. A Venezuelan bakery classic."
+    tags: [snack, baked]
+    utensils: [Oven]
+    ingredients:
+      - name: Dough
+        items:
+          - [strong bread flour, 500, g]
+          - [warm milk, 220, ml]
+          - [egg, 1, null]
+          - [butter, 60, g]
+          - [sugar, 50, g]
+          - [dried yeast, 7, g]
+          - [salt, 0.5, tsp]
+      - name: Filling and syrup
+        items:
+          - [grated papelón or panela, 300, g]
+          - [grated white cheese, 150, g]
+          - [aniseed, 1, tbsp]
+          - [melted butter, 40, g]
+          - [water, 150, ml]
+          - [cloves, 3, null]
+    steps:
+      - Knead the dough ingredients for 10 minutes until smooth and leave covered to rise for 1 hour.
+      - Roll the dough into a 50 x 30 cm rectangle, brush it with the butter and scatter 200 g of papelón, the cheese and the aniseed.
+      - Roll it up from the long side and cut into 12 slices. Place them in a greased tin, slightly apart, and leave to rise for 30 minutes.
+      - Bake at 180 °C for 25 minutes. Meanwhile, boil the rest of the papelón with the water and cloves for 5 minutes to make a syrup.
+      - Pour the syrup over the golfeados as they come out of the oven and bake for 5 minutes more so they shine.
+
+  - name: Quesillo
+    health: [RED, "A condensed-milk custard with caramel: high in sugar."]
+    nutrition: [360, 10, 52, 12]
+    photo: cocina-venezolana/quesillo.jpg
+    category: Desserts
+    difficulty: EASY
+    prep: 15
+    cook: 60
+    servings: 8
+    notes: "The most Venezuelan dessert, a cousin of flan. It is made with condensed milk and sets with small holes, like a cheese, hence its name."
+    tags: [dessert, water bath, vegetarian, gluten-free]
+    utensils: [Oven, Blender]
+    ingredients:
+      - items:
+          - [condensed milk, 400, g]
+          - [whole milk, 400, ml]
+          - [eggs, 5, null]
+          - [vanilla, 1, tsp]
+          - [sugar for the caramel, 150, g]
+    steps:
+      - Make a caramel with the sugar in a pan, without stirring, until golden. Pour it into a quesillo or flan mould and tilt it to coat the base and sides.
+      - Blend the condensed milk, milk, eggs and vanilla just until mixed.
+      - Pour into the mould, cover and bake in a water bath at 180 °C for 50-60 minutes, until set (or 45 minutes on the hob in a quesillera).
+      - Let it cool, then chill for at least 4 hours. Run a knife round the edge and turn it out.
+
+  - name: Venezuelan bienmesabe
+    health: [RED, "A coconut dessert with syrup, egg yolks and sponge: very sweet and high in calories."]
+    nutrition: [430, 6, 55, 21]
+    category: Desserts
+    difficulty: MEDIUM
+    prep: 30
+    cook: 30
+    servings: 8
+    notes: "Not the Spanish bienmesabe: in Venezuela it is a coconut and egg-yolk cream layered with sponge, finished with cinnamon. Make it the day before."
+    tags: [dessert, celebration, vegetarian]
+    ingredients:
+      - items:
+          - [coconut milk, 800, ml]
+          - [sugar, 200, g]
+          - [egg yolks, 6, null]
+          - [ladyfinger biscuits, 24, null]
+          - [sweet wine or rum, 4, tbsp]
+          - [desiccated coconut, 40, g]
+          - [ground cinnamon, 1, tsp]
+    steps:
+      - Warm the coconut milk with the sugar until dissolved.
+      - Beat the yolks, whisk in a ladle of the hot milk and pour back into the pan. Cook over low heat, stirring, until it thickens like custard, without boiling.
+      - Dip the biscuits in the sweet wine and cover the bottom of a dish. Cover with cream and repeat the layers, finishing with cream.
+      - Sprinkle with toasted desiccated coconut and cinnamon, and chill for at least 6 hours.
+
+  - name: Green papaya sweet (dulce de lechosa)
+    health: [RED, "Green papaya in syrup: almost all sugar."]
+    nutrition: [180, 1, 46, 0]
+    photo: cocina-venezolana/dulce-de-lechosa.jpg
+    category: Preserves and jams
+    difficulty: EASY
+    prep: 20
+    cook: 60
+    servings: 10
+    notes: "Lechosa is what papaya is called in Venezuela. This sweet of green papaya strips is always on the Christmas table."
+    tags: [christmas, vegan, gluten-free]
+    ingredients:
+      - items:
+          - [green papaya, 1.5, kg]
+          - [papelón or dark brown sugar, 500, g]
+          - [water, 1, l]
+          - [cinnamon sticks, 2, null]
+          - [cloves, 6, null]
+          - [bicarbonate of soda, 1, tsp]
+    steps:
+      - Peel and deseed the papaya and cut it into thin strips. Soak them for 1 hour in water with the bicarbonate so they stay firm, then rinse well.
+      - Boil the water with the papelón, cinnamon and cloves for 10 minutes.
+      - Add the papaya and simmer gently for about 45 minutes, until glossy and the syrup is thick.
+      - Store in clean jars. It keeps for several weeks in the fridge.
+
+  - name: Papelón con limón
+    health: [YELLOW, "A panela and lime drink: refreshing, but with quite a lot of sugar."]
+    nutrition: [120, 0, 31, 0]
+    photo: cocina-venezolana/papelon-con-limon.jpg
+    category: Drinks
+    difficulty: EASY
+    prep: 10
+    cook: 5
+    servings: 6
+    notes: The refreshing drink of the areperas, made with papelón (panela) dissolved in water with plenty of lime.
+    tags: [drink, cold, vegan, gluten-free]
+    ingredients:
+      - items:
+          - [papelón or panela, 200, g]
+          - [water, 1.5, l]
+          - [limes, 4, null]
+          - [ice, null, null]
+    steps:
+      - Warm half a litre of water with the chopped papelón until it dissolves.
+      - Add the rest of the cold water and the lime juice. Taste and adjust the sweetness.
+      - Serve very cold with ice.
+
+  - name: Venezuelan chicha
+    health: [YELLOW, "A creamy rice and milk drink: carbohydrate with added sugar."]
+    nutrition: [260, 7, 46, 5]
+    photo: cocina-venezolana/chicha-venezolana.jpg
+    category: Drinks
+    difficulty: EASY
+    prep: 10
+    cook: 30
+    servings: 6
+    notes: "Very different from Andean chichas: a thick, alcohol-free drink of cooked rice and milk, sold at street stalls topped with cinnamon and condensed milk."
+    tags: [drink, cold, vegetarian, gluten-free]
+    utensils: [Blender]
+    ingredients:
+      - items:
+          - [rice, 200, g]
+          - [water, 1, l]
+          - [milk, 500, ml]
+          - [condensed milk, 150, g]
+          - [vanilla, 1, tsp]
+          - [ground cinnamon, null, null]
+          - [ice, null, null]
+    steps:
+      - Simmer the rice in the water for 25 minutes, until very soft. Let it cool.
+      - Blend it with its water, the milk, condensed milk and vanilla until very smooth.
+      - Chill and serve with ice, ground cinnamon and a drizzle of condensed milk.
